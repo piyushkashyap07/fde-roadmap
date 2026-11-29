@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "FDE Learning Roadmap"
   text: "From Python & DSA to Production AI Engineering."
-  tagline: "A 100% free, open-source 11-phase curriculum for students and backend developers targeting Big Tech Forward Deployed Engineer roles — zero login walls, zero paid-ebook hype."
+  tagline: "An open-source 11-phase curriculum for students and backend developers targeting Big Tech Forward Deployed Engineer roles — structured from Python & DSA to production AI and client delivery."
   actions:
     - theme: brand
       text: Start the Roadmap →
@@ -13,18 +13,21 @@ hero:
       text: DSA Question Bank
       link: /dsa/
     - theme: alt
-      text: Phase Projects
+      text: Projects
       link: /projects/
+    - theme: alt
+      text: Buy Me a Coffee
+      link: https://buymeacoffee.com/piyushkashv
 
 features:
   - title: "11 Sequenced Phases"
     details: "Learn in the exact order that matters: Python, DSA & APIs → Classical ML & LLMs → RAG, Agents & MCP → AI Security, Azure Cloud & Client Consulting."
   - title: "Built for Real Enterprise Reality"
     details: "Python-only and Azure-first (with AWS & GCP equivalents), covering document-level RAG permissions, evaluations, LLMOps, and BRD/SDD/SOW/ROI delivery."
-  - title: "DSA + FDE Coding Practice"
+  - title: "150 DSA Problems Across 18 Patterns"
     details: "Pattern-grouped LeetCode problems with intuition, brute-force vs. optimal Python solutions tucked inside collapsible blocks, and direct practice links."
   - title: "3 Original Flagship Capstones"
-    details: "No shallow tutorial clones: 3 original, enterprise-grade FDE projects with full code, tests, evaluations, and case studies (Coming Soon)."
+    details: "3 enterprise-grade FDE projects with full code, tests, evaluations, and case studies (Coming Soon)."
 ---
 
 ## Why This Exists

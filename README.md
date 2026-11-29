@@ -1,8 +1,9 @@
 # FDE Roadmap — Open-Source Forward Deployed Engineer Curriculum
 
-> A free, phase-wise learning resource and interview prep handbook for becoming a **Forward Deployed Engineer (FDE)** — from Python, DSA, and FastAPI to Classical ML, LLMs, RAG, Agents, MCP, AI Security, Azure-first Cloud/LLMOps, and Client Consulting.
+> A phase-wise learning resource and interview prep handbook for becoming a **Forward Deployed Engineer (FDE)** — from Python, DSA, and FastAPI to Classical ML, LLMs, RAG, Agents, MCP, AI Security, Azure-first Cloud/LLMOps, and Client Consulting.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-yellow.svg)](https://buymeacoffee.com/piyushkashv)
 
 ---
 
@@ -10,13 +11,13 @@
 
 Most prep resources split into two incomplete camps:
 1. **Generic SWE Prep** — heavy on LeetCode, blind to production AI, RAG evaluations, MCP integrations, enterprise AI security, and client delivery.
-2. **Hype-Driven AI Courses / Ebooks** — expensive, shallow tutorials that skip engineering foundations, testing, permissions, and business ROI.
+2. **Surface-Level AI Tutorials** — focused on quick demos while skipping engineering foundations, testing, permissions, and business ROI.
 
-This project brings everything together in **one clear, 100% free, open-source roadmap**:
+This project brings everything together in **one clear, open-source roadmap**:
 - **Opinionated Stack:** **Python** as the single core language; **Azure-first** for enterprise cloud (with **AWS** and **GCP** equivalents mapped alongside).
-- **11 Sequenced Phases + Classical ML:** Learn in the right order and build a checkpoint project at the end of every phase.
-- **Dedicated DSA Question Bank:** Curated coding patterns with intuition, brute-force vs. optimal Python solutions, and LeetCode practice links.
-- **Cloneable Phase Capstone Repos:** Separate starter repositories designed to be forked, customized, and showcased to recruiters.
+- **11 Sequenced Phases + Classical ML:** Learn in the right order from fundamentals to enterprise client delivery.
+- **Complete DSA 150 Question Bank:** All 150 problems across 18 patterns with intuition, brute-force vs. optimal Python solutions, and LeetCode + video links.
+- **3 Original Flagship Capstones:** Production-style FDE builds with code, tests, evaluations, and case studies *(Coming Soon)*.
 - **Medium Deep-Dives:** Concise explanations on-site, paired with long-form Medium articles wherever deeper architectural context helps.
 
 ---
@@ -35,9 +36,9 @@ This project brings everything together in **one clear, 100% free, open-source r
 | **Phase 8** | Security, Identity & Enterprise AI Governance (IAM/SSO, Prompt Injection, RAG ACLs, Guardrails) | Coming Soon |
 | **Phase 9** | Cloud, DevOps & Production Engineering (Docker, Azure/AWS/GCP, CI/CD, Terraform, K8s, LLMOps) | Coming Soon |
 | **Phase 10** | FDE Business, Consulting & Customer Engineering (Discovery, BRD/SDD/TDD/SOW, Demos, ROI) | Coming Soon |
-| **Phase 11** | Portfolio & Job Preparation (3 Production Capstones, System Design, FDE Interviews) | Coming Soon |
+| **Phase 11** | Portfolio & Job Preparation (3 Flagship Capstones, System Design, FDE Interviews) | Coming Soon |
 
-Plus: **[DSA Question Bank](./docs/dsa/index.md)** (Patterns + FDE Practical Coding) and **[Capstone Projects Hub](./docs/projects/index.md)**.
+Plus: **[DSA 150 Question Bank](./docs/dsa/index.md)** (All 150 Live) and **[Capstone Projects Hub](./docs/projects/index.md)**.
 
 ---
 
@@ -59,6 +60,8 @@ npm run docs:preview
 
 ---
 
-## Contributing
+## Support & Contributing
 
-Contributions are welcome under the [MIT License](./LICENSE)—especially typo fixes, additional LeetCode/FDE problem edge cases, and AWS/GCP mapping improvements.
+Contributions are welcome under the [MIT License](./LICENSE)—especially typo fixes, edge cases, and AWS/GCP mapping improvements.
+
+If this roadmap helped you learn or prepare for an interview, you can support the work here: [Buy Me a Coffee](https://buymeacoffee.com/piyushkashv).

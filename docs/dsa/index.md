@@ -1,8 +1,6 @@
-# DSA 150 & FDE Coding Question Bank
+# DSA 150 Question Bank
 
-Big Tech Forward Deployed Engineer interviews mix **pattern-based DSA coding** with **practical engineering scenarios** (caches, parsers, rate limiters, dependency resolution).
-
-Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramming everything at the end.
+Master all **150 LeetCode problems across 18 core interview patterns**—ordered so you can solve **2–3 problems per week** alongside Phases 1–11.
 
 ## How Each Problem Guide Works
 
@@ -35,6 +33,5 @@ Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramm
 | 16 | **Intervals** | 6 | **All 6 Guides Live** | [Open Track →](/dsa/intervals/) |
 | 17 | **Math & Geometry** | 8 | **All 8 Guides Live** | [Open Track →](/dsa/math-and-geometry/) |
 | 18 | **Bit Manipulation** | 7 | **All 7 Guides Live** | [Open Track →](/dsa/bit-manipulation/) |
-| — | **FDE Practical Coding** | — | Coming Soon | [Open Track →](/dsa/fde-practical-coding/) |
 
 *Video walkthrough reference: [Python DSA 150 Playlist](https://www.youtube.com/playlist?list=PLPe9IkX86X3y5m_MvtNu2ughxsvkqUNKr).*

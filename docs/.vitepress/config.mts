@@ -5,7 +5,7 @@ export default withMermaid(
   defineConfig({
     title: 'FDE Roadmap',
     description:
-      'Free, open-source Forward Deployed Engineer (FDE) learning roadmap: Python, DSA, FastAPI, Classical ML, LLMs, RAG, Agents, MCP, AI Security, Azure/Cloud & Client Consulting.',
+      'Open-source Forward Deployed Engineer (FDE) learning roadmap: Python, DSA, FastAPI, Classical ML, LLMs, RAG, Agents, MCP, AI Security, Azure/Cloud & Client Consulting.',
     cleanUrls: true,
     lastUpdated: true,
 
@@ -20,6 +20,7 @@ export default withMermaid(
         { text: 'Roadmap', link: '/roadmap/', activeMatch: '/roadmap/' },
         { text: 'DSA Practice', link: '/dsa/', activeMatch: '/dsa/' },
         { text: 'Projects', link: '/projects/', activeMatch: '/projects/' },
+        { text: 'Buy Me a Coffee', link: 'https://buymeacoffee.com/piyushkashv' },
       ],
 
       search: {
@@ -45,7 +46,8 @@ export default withMermaid(
       ],
 
       footer: {
-        message: 'MIT Licensed — Free & Open Source for Every Learner.',
+        message:
+          'Released under the MIT License · <a href="https://buymeacoffee.com/piyushkashv" target="_blank" rel="noopener">Support on Buy Me a Coffee</a>',
         copyright: 'Built for aspiring Forward Deployed Engineers.',
       },
 
@@ -906,13 +908,6 @@ export default withMermaid(
                 text: '7. Reverse Integer',
                 link: '/dsa/bit-manipulation/150-reverse-integer',
               },
-            ],
-          },
-          {
-            text: 'FDE Practical Coding',
-            collapsed: true,
-            items: [
-              { text: 'Overview (Coming Soon)', link: '/dsa/fde-practical-coding/' },
             ],
           },
         ],
