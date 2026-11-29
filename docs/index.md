@@ -1,0 +1,54 @@
+---
+layout: home
+
+hero:
+  name: "FDE Learning Roadmap"
+  text: "From Python & DSA to Production AI Engineering."
+  tagline: "A 100% free, open-source 11-phase curriculum for students and backend developers targeting Big Tech Forward Deployed Engineer roles — zero login walls, zero paid-ebook hype."
+  actions:
+    - theme: brand
+      text: Start the Roadmap →
+      link: /roadmap/
+    - theme: alt
+      text: DSA Question Bank
+      link: /dsa/
+    - theme: alt
+      text: Phase Projects
+      link: /projects/
+
+features:
+  - title: "11 Sequenced Phases"
+    details: "Learn in the exact order that matters: Python, DSA & APIs → Classical ML & LLMs → RAG, Agents & MCP → AI Security, Azure Cloud & Client Consulting."
+  - title: "Built for Real Enterprise Reality"
+    details: "Python-only and Azure-first (with AWS & GCP equivalents), covering document-level RAG permissions, evaluations, LLMOps, and BRD/SDD/SOW/ROI delivery."
+  - title: "DSA + FDE Coding Practice"
+    details: "Pattern-grouped LeetCode problems with intuition, brute-force vs. optimal Python solutions tucked inside collapsible blocks, and direct practice links."
+  - title: "Cloneable Capstone Projects"
+    details: "Every phase ends with a build checkpoint and cloneable starter repo designed with customization challenges so your portfolio stands out."
+---
+
+## Why This Exists
+
+Most learning resources leave a gap between **passing coding interviews** and **deploying trustworthy AI systems for real enterprise clients**.
+
+- **No login required:** Jump straight into any phase, diagram, or coding problem.
+- **Self-contained + Medium deep-dives:** Understand the core concept on-page, then read linked Medium articles whenever a topic needs deep architectural walkthroughs.
+- **Active Build Rollout:** All 11 phases are mapped today and being populated phase-by-phase. Unfinished modules are clearly marked **Coming Soon**.
+
+---
+
+## Quick Jump by Phase
+
+| Phase | Track | Status | Link |
+| :---: | :--- | :--- | :--- |
+| **1** | Programming & Software Engineering Foundations | Starter Live | [Open Phase 1](/roadmap/phase-01-foundations/) |
+| **2** | Backend Engineering, APIs & Databases | Coming Soon | [Open Phase 2](/roadmap/phase-02-backend-apis-databases/) |
+| **3** | Classical ML & LLM Engineering Foundations | Starter Live | [Open Phase 3](/roadmap/phase-03-ml-and-llm-engineering/) |
+| **4** | RAG (Retrieval-Augmented Generation) | Coming Soon | [Open Phase 4](/roadmap/phase-04-rag/) |
+| **5** | Multimodal AI & Knowledge Graphs | Coming Soon | [Open Phase 5](/roadmap/phase-05-multimodal-and-knowledge-graphs/) |
+| **6** | AI Agents & Agentic Workflows | Coming Soon | [Open Phase 6](/roadmap/phase-06-ai-agents/) |
+| **7** | MCP & Enterprise Integrations | Coming Soon | [Open Phase 7](/roadmap/phase-07-mcp-and-enterprise-integrations/) |
+| **8** | Security, Identity & Enterprise AI Governance | Coming Soon | [Open Phase 8](/roadmap/phase-08-security-identity-governance/) |
+| **9** | Cloud, DevOps & Production Engineering | Coming Soon | [Open Phase 9](/roadmap/phase-09-cloud-devops-llmops/) |
+| **10** | FDE Business, Consulting & Customer Engineering | Coming Soon | [Open Phase 10](/roadmap/phase-10-fde-consulting-and-delivery/) |
+| **11** | Portfolio & Job Preparation | Coming Soon | [Open Phase 11](/roadmap/phase-11-portfolio-and-interviews/) |

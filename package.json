@@ -1,0 +1,17 @@
+{
+  "name": "fde-roadmap",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, open-source Forward Deployed Engineer (FDE) learning roadmap built with VitePress.",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "mermaid": "^11.17.2",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}
