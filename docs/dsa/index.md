@@ -25,8 +25,8 @@ Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramm
 | 6 | **Linked List & Cache Design** | 11 | **All 11 Guides Live** | [Open Track →](/dsa/linked-list/) |
 | 7 | **Trees** | 15 | **All 15 Guides Live** | [Open Track →](/dsa/trees/) |
 | 8 | **Tries** | 3 | **All 3 Guides Live** | [Open Track →](/dsa/tries/) |
-| 9 | **Heap / Priority Queue** | 7 | Playlist Indexed | [Open Track →](/dsa/heap-priority-queue/) |
-| 10 | **Backtracking** | 9 | Playlist Indexed | [Open Track →](/dsa/backtracking/) |
+| 9 | **Heap / Priority Queue** | 7 | **All 7 Guides Live** | [Open Track →](/dsa/heap-priority-queue/) |
+| 10 | **Backtracking** | 9 | **All 9 Guides Live** | [Open Track →](/dsa/backtracking/) |
 | 11 | **Graphs** | 13 | Playlist Indexed | [Open Track →](/dsa/graphs/) |
 | 12 | **Advanced Graphs** | 6 | Playlist Indexed | [Open Track →](/dsa/advanced-graphs/) |
 | 13 | **1-D Dynamic Programming** | 12 | Playlist Indexed | [Open Track →](/dsa/1d-dp/) |

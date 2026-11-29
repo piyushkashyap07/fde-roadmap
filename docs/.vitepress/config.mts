@@ -491,17 +491,81 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Heap / Priority Queue (7)',
-            collapsed: true,
+            text: 'Heap / Priority Queue (7/7)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (7 Problems)', link: '/dsa/heap-priority-queue/' },
+              { text: 'Pattern Overview', link: '/dsa/heap-priority-queue/' },
+              {
+                text: '703. Kth Largest in a Stream',
+                link: '/dsa/heap-priority-queue/64-kth-largest-element-in-a-stream',
+              },
+              {
+                text: '1046. Last Stone Weight',
+                link: '/dsa/heap-priority-queue/65-last-stone-weight',
+              },
+              {
+                text: '973. K Closest Points to Origin',
+                link: '/dsa/heap-priority-queue/66-k-closest-points-to-origin',
+              },
+              {
+                text: '215. Kth Largest in an Array',
+                link: '/dsa/heap-priority-queue/67-kth-largest-element-in-an-array',
+              },
+              {
+                text: '621. Task Scheduler',
+                link: '/dsa/heap-priority-queue/68-task-scheduler',
+              },
+              {
+                text: '355. Design Twitter',
+                link: '/dsa/heap-priority-queue/69-design-twitter',
+              },
+              {
+                text: '295. Find Median from Data Stream',
+                link: '/dsa/heap-priority-queue/70-find-median-from-data-stream',
+              },
             ],
           },
           {
-            text: 'Backtracking (9)',
-            collapsed: true,
+            text: 'Backtracking (9/9)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (9 Problems)', link: '/dsa/backtracking/' },
+              { text: 'Pattern Overview', link: '/dsa/backtracking/' },
+              {
+                text: '78. Subsets',
+                link: '/dsa/backtracking/71-subsets',
+              },
+              {
+                text: '39. Combination Sum',
+                link: '/dsa/backtracking/72-combination-sum',
+              },
+              {
+                text: '46. Permutations',
+                link: '/dsa/backtracking/73-permutations',
+              },
+              {
+                text: '90. Subsets II',
+                link: '/dsa/backtracking/74-subsets-ii',
+              },
+              {
+                text: '40. Combination Sum II',
+                link: '/dsa/backtracking/75-combination-sum-ii',
+              },
+              {
+                text: '79. Word Search',
+                link: '/dsa/backtracking/76-word-search',
+              },
+              {
+                text: '131. Palindrome Partitioning',
+                link: '/dsa/backtracking/77-palindrome-partitioning',
+              },
+              {
+                text: '17. Letter Combinations',
+                link: '/dsa/backtracking/78-letter-combinations-of-a-phone-number',
+              },
+              {
+                text: '51. N-Queens',
+                link: '/dsa/backtracking/79-n-queens',
+              },
             ],
           },
           {
