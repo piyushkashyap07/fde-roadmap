@@ -835,17 +835,77 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Math & Geometry (8)',
-            collapsed: true,
+            text: 'Math & Geometry (8/8)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (8 Problems)', link: '/dsa/math-and-geometry/' },
+              { text: 'Pattern Overview', link: '/dsa/math-and-geometry/' },
+              {
+                text: '48. Rotate Image',
+                link: '/dsa/math-and-geometry/136-rotate-image',
+              },
+              {
+                text: '54. Spiral Matrix',
+                link: '/dsa/math-and-geometry/137-spiral-matrix',
+              },
+              {
+                text: '73. Set Matrix Zeroes',
+                link: '/dsa/math-and-geometry/138-set-matrix-zeroes',
+              },
+              {
+                text: '202. Happy Number',
+                link: '/dsa/math-and-geometry/139-happy-number',
+              },
+              {
+                text: '66. Plus One',
+                link: '/dsa/math-and-geometry/140-plus-one',
+              },
+              {
+                text: '50. Pow(x, n)',
+                link: '/dsa/math-and-geometry/141-pow-x-n',
+              },
+              {
+                text: '43. Multiply Strings',
+                link: '/dsa/math-and-geometry/142-multiply-strings',
+              },
+              {
+                text: '2013. Detect Squares',
+                link: '/dsa/math-and-geometry/143-detect-squares',
+              },
             ],
           },
           {
-            text: 'Bit Manipulation (7)',
-            collapsed: true,
+            text: 'Bit Manipulation (7/7)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (7 Problems)', link: '/dsa/bit-manipulation/' },
+              { text: 'Pattern Overview', link: '/dsa/bit-manipulation/' },
+              {
+                text: '136. Single Number',
+                link: '/dsa/bit-manipulation/144-single-number',
+              },
+              {
+                text: '191. Number of 1 Bits',
+                link: '/dsa/bit-manipulation/145-number-of-1-bits',
+              },
+              {
+                text: '338. Counting Bits',
+                link: '/dsa/bit-manipulation/146-counting-bits',
+              },
+              {
+                text: '190. Reverse Bits',
+                link: '/dsa/bit-manipulation/147-reverse-bits',
+              },
+              {
+                text: '268. Missing Number',
+                link: '/dsa/bit-manipulation/148-missing-number',
+              },
+              {
+                text: '371. Sum of Two Integers',
+                link: '/dsa/bit-manipulation/149-sum-of-two-integers',
+              },
+              {
+                text: '7. Reverse Integer',
+                link: '/dsa/bit-manipulation/150-reverse-integer',
+              },
             ],
           },
           {

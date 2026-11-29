@@ -33,8 +33,8 @@ Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramm
 | 14 | **2-D Dynamic Programming** | 11 | **All 11 Guides Live** | [Open Track →](/dsa/2d-dp/) |
 | 15 | **Greedy** | 8 | **All 8 Guides Live** | [Open Track →](/dsa/greedy/) |
 | 16 | **Intervals** | 6 | **All 6 Guides Live** | [Open Track →](/dsa/intervals/) |
-| 17 | **Math & Geometry** | 8 | Playlist Indexed | [Open Track →](/dsa/math-and-geometry/) |
-| 18 | **Bit Manipulation** | 7 | Playlist Indexed | [Open Track →](/dsa/bit-manipulation/) |
+| 17 | **Math & Geometry** | 8 | **All 8 Guides Live** | [Open Track →](/dsa/math-and-geometry/) |
+| 18 | **Bit Manipulation** | 7 | **All 7 Guides Live** | [Open Track →](/dsa/bit-manipulation/) |
 | — | **FDE Practical Coding** | — | Coming Soon | [Open Track →](/dsa/fde-practical-coding/) |
 
 *Video walkthrough reference: [Python DSA 150 Playlist](https://www.youtube.com/playlist?list=PLPe9IkX86X3y5m_MvtNu2ughxsvkqUNKr).*
