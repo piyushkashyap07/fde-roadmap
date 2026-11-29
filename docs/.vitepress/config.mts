@@ -9,6 +9,12 @@ export default withMermaid(
     cleanUrls: true,
     lastUpdated: true,
 
+    vite: {
+      optimizeDeps: {
+        include: ['mermaid'],
+      },
+    },
+
     themeConfig: {
       nav: [
         { text: 'Roadmap', link: '/roadmap/', activeMatch: '/roadmap/' },
