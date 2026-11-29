@@ -45,4 +45,5 @@ flowchart LR
 ## Parallel Tracks
 
 - **[DSA Question Bank →](/dsa/)** — Practice pattern-by-pattern coding problems alongside Phases 1–11 (with intuition, optimal Python code, and LeetCode links).
+- **[CS Core, LLD & HLD System Design →](/system-design/)** — Master Operating Systems, DBMS internals, Networking, Python Design Patterns/LLD, and Classic + AI System Design (HLD).
 - **[Capstone Projects Hub →](/projects/)** — Cloneable demo repos with customization checklists so your GitHub stands out to recruiters.

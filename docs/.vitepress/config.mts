@@ -19,6 +19,7 @@ export default withMermaid(
       nav: [
         { text: 'Roadmap', link: '/roadmap/', activeMatch: '/roadmap/' },
         { text: 'DSA Practice', link: '/dsa/', activeMatch: '/dsa/' },
+        { text: 'System Design & CS', link: '/system-design/', activeMatch: '/system-design/' },
         { text: 'Projects', link: '/projects/', activeMatch: '/projects/' },
         { text: 'Buy Me a Coffee', link: 'https://buymeacoffee.com/piyushkashv' },
       ],
@@ -952,6 +953,38 @@ export default withMermaid(
                 text: '7. Reverse Integer',
                 link: '/dsa/bit-manipulation/150-reverse-integer',
               },
+            ],
+          },
+        ],
+
+        '/system-design/': [
+          {
+            text: 'Overview',
+            items: [{ text: 'CS Core, LLD & HLD Map', link: '/system-design/' }],
+          },
+          {
+            text: 'CS Core Fundamentals',
+            collapsed: false,
+            items: [
+              { text: 'Operating Systems', link: '/system-design/operating-systems' },
+              { text: 'DBMS Internals & Scaling', link: '/system-design/dbms-internals' },
+              { text: 'Computer Networking', link: '/system-design/computer-networking' },
+            ],
+          },
+          {
+            text: 'Low-Level Design (LLD)',
+            collapsed: false,
+            items: [
+              { text: 'Design Patterns & Concurrency', link: '/system-design/lld-patterns' },
+              { text: 'Machine Coding Problems', link: '/system-design/lld-problems' },
+            ],
+          },
+          {
+            text: 'High-Level Design (HLD)',
+            collapsed: false,
+            items: [
+              { text: 'HLD Building Blocks', link: '/system-design/hld-fundamentals' },
+              { text: 'Case Studies (Classic & AI)', link: '/system-design/hld-case-studies' },
             ],
           },
         ],

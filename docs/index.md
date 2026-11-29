@@ -13,6 +13,9 @@ hero:
       text: DSA Question Bank
       link: /dsa/
     - theme: alt
+      text: System Design & CS
+      link: /system-design/
+    - theme: alt
       text: Projects
       link: /projects/
     - theme: alt
@@ -44,8 +47,8 @@ Most learning resources leave a gap between **passing coding interviews** and **
 
 | Phase | Track | Status | Link |
 | :---: | :--- | :--- | :--- |
-| **1** | Programming & Software Engineering Foundations | Starter Live | [Open Phase 1](/roadmap/phase-01-foundations/) |
-| **2** | Backend Engineering, APIs & Databases | Coming Soon | [Open Phase 2](/roadmap/phase-02-backend-apis-databases/) |
+| **1** | Programming & Software Engineering Foundations | **All 7 Live** | [Open Phase 1](/roadmap/phase-01-foundations/) |
+| **2** | Backend Engineering, APIs & Databases | **All 7 Live** | [Open Phase 2](/roadmap/phase-02-backend-apis-databases/) |
 | **3** | Classical ML & LLM Engineering Foundations | Starter Live | [Open Phase 3](/roadmap/phase-03-ml-and-llm-engineering/) |
 | **4** | RAG (Retrieval-Augmented Generation) | Coming Soon | [Open Phase 4](/roadmap/phase-04-rag/) |
 | **5** | Multimodal AI & Knowledge Graphs | Coming Soon | [Open Phase 5](/roadmap/phase-05-multimodal-and-knowledge-graphs/) |
