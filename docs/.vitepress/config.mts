@@ -260,7 +260,7 @@ export default withMermaid(
           {
             text: 'Capstone Projects',
             items: [
-              { text: '3 Flagship Projects (Coming Soon)', link: '/projects/' },
+              { text: 'Overview (Coming Soon)', link: '/projects/' },
             ],
           },
         ],

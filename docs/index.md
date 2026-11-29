@@ -24,7 +24,7 @@ features:
   - title: "DSA + FDE Coding Practice"
     details: "Pattern-grouped LeetCode problems with intuition, brute-force vs. optimal Python solutions tucked inside collapsible blocks, and direct practice links."
   - title: "3 Original Flagship Capstones"
-    details: "No shallow tutorial clones: build 3 enterprise-grade projects (Data/ML Pipeline, Permission-Aware RAG, HITL MCP Agent) with full code, evals, and case studies."
+    details: "No shallow tutorial clones: 3 original, enterprise-grade FDE projects with full code, tests, evaluations, and case studies (Coming Soon)."
 ---
 
 ## Why This Exists
