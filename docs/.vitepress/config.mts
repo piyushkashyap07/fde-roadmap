@@ -253,20 +253,68 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Sliding Window (6)',
-            collapsed: true,
+            text: 'Sliding Window (6/6)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (6 Problems)', link: '/dsa/sliding-window/' },
+              { text: 'Pattern Overview', link: '/dsa/sliding-window/' },
+              {
+                text: '121. Best Time to Buy & Sell Stock',
+                link: '/dsa/sliding-window/15-best-time-to-buy-and-sell-stock',
+              },
+              {
+                text: '3. Longest Substring Without Repeating',
+                link: '/dsa/sliding-window/16-longest-substring-without-repeating-characters',
+              },
+              {
+                text: '424. Longest Repeating Char Replacement',
+                link: '/dsa/sliding-window/17-longest-repeating-character-replacement',
+              },
+              {
+                text: '567. Permutation in String',
+                link: '/dsa/sliding-window/18-permutation-in-string',
+              },
+              {
+                text: '76. Minimum Window Substring',
+                link: '/dsa/sliding-window/19-minimum-window-substring',
+              },
+              {
+                text: '239. Sliding Window Maximum',
+                link: '/dsa/sliding-window/20-sliding-window-maximum',
+              },
             ],
           },
           {
-            text: 'Stack (7)',
-            collapsed: true,
+            text: 'Stack (7/7)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (7 Problems)', link: '/dsa/stack/' },
+              { text: 'Pattern Overview', link: '/dsa/stack/' },
               {
                 text: '20. Valid Parentheses',
                 link: '/dsa/stack/21-valid-parentheses',
+              },
+              {
+                text: '155. Min Stack',
+                link: '/dsa/stack/22-min-stack',
+              },
+              {
+                text: '150. Evaluate RPN',
+                link: '/dsa/stack/23-evaluate-reverse-polish-notation',
+              },
+              {
+                text: '22. Generate Parentheses',
+                link: '/dsa/stack/24-generate-parentheses',
+              },
+              {
+                text: '739. Daily Temperatures',
+                link: '/dsa/stack/25-daily-temperatures',
+              },
+              {
+                text: '853. Car Fleet',
+                link: '/dsa/stack/26-car-fleet',
+              },
+              {
+                text: '84. Largest Rectangle in Histogram',
+                link: '/dsa/stack/27-largest-rectangle-in-histogram',
               },
             ],
           },
