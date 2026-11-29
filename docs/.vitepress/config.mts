@@ -765,14 +765,74 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Greedy (8)',
-            collapsed: true,
-            items: [{ text: 'Pattern Overview (8 Problems)', link: '/dsa/greedy/' }],
+            text: 'Greedy (8/8)',
+            collapsed: false,
+            items: [
+              { text: 'Pattern Overview', link: '/dsa/greedy/' },
+              {
+                text: '53. Maximum Subarray',
+                link: '/dsa/greedy/122-maximum-subarray',
+              },
+              {
+                text: '55. Jump Game',
+                link: '/dsa/greedy/123-jump-game',
+              },
+              {
+                text: '45. Jump Game II',
+                link: '/dsa/greedy/124-jump-game-ii',
+              },
+              {
+                text: '134. Gas Station',
+                link: '/dsa/greedy/125-gas-station',
+              },
+              {
+                text: '846. Hand of Straights',
+                link: '/dsa/greedy/126-hand-of-straights',
+              },
+              {
+                text: '1899. Merge Triplets',
+                link: '/dsa/greedy/127-merge-triplets-to-form-target-triplet',
+              },
+              {
+                text: '763. Partition Labels',
+                link: '/dsa/greedy/128-partition-labels',
+              },
+              {
+                text: '678. Valid Parenthesis String',
+                link: '/dsa/greedy/129-valid-parenthesis-string',
+              },
+            ],
           },
           {
-            text: 'Intervals (6)',
-            collapsed: true,
-            items: [{ text: 'Pattern Overview (6 Problems)', link: '/dsa/intervals/' }],
+            text: 'Intervals (6/6)',
+            collapsed: false,
+            items: [
+              { text: 'Pattern Overview', link: '/dsa/intervals/' },
+              {
+                text: '57. Insert Interval',
+                link: '/dsa/intervals/130-insert-interval',
+              },
+              {
+                text: '56. Merge Intervals',
+                link: '/dsa/intervals/131-merge-intervals',
+              },
+              {
+                text: '435. Non-overlapping Intervals',
+                link: '/dsa/intervals/132-non-overlapping-intervals',
+              },
+              {
+                text: '252. Meeting Rooms',
+                link: '/dsa/intervals/133-meeting-rooms',
+              },
+              {
+                text: '253. Meeting Rooms II',
+                link: '/dsa/intervals/134-meeting-rooms-ii',
+              },
+              {
+                text: '1851. Minimum Interval for Query',
+                link: '/dsa/intervals/135-minimum-interval-to-include-each-query',
+              },
+            ],
           },
           {
             text: 'Math & Geometry (8)',

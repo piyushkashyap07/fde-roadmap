@@ -31,8 +31,8 @@ Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramm
 | 12 | **Advanced Graphs** | 6 | **All 6 Guides Live** | [Open Track →](/dsa/advanced-graphs/) |
 | 13 | **1-D Dynamic Programming** | 12 | **All 12 Guides Live** | [Open Track →](/dsa/1d-dp/) |
 | 14 | **2-D Dynamic Programming** | 11 | **All 11 Guides Live** | [Open Track →](/dsa/2d-dp/) |
-| 15 | **Greedy** | 8 | Playlist Indexed | [Open Track →](/dsa/greedy/) |
-| 16 | **Intervals** | 6 | Playlist Indexed | [Open Track →](/dsa/intervals/) |
+| 15 | **Greedy** | 8 | **All 8 Guides Live** | [Open Track →](/dsa/greedy/) |
+| 16 | **Intervals** | 6 | **All 6 Guides Live** | [Open Track →](/dsa/intervals/) |
 | 17 | **Math & Geometry** | 8 | Playlist Indexed | [Open Track →](/dsa/math-and-geometry/) |
 | 18 | **Bit Manipulation** | 7 | Playlist Indexed | [Open Track →](/dsa/bit-manipulation/) |
 | — | **FDE Practical Coding** | — | Coming Soon | [Open Track →](/dsa/fde-practical-coding/) |
