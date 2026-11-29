@@ -17,25 +17,161 @@ Low-Level Design (LLD) tests whether you can translate messy product requirement
 
 ---
 
-## 1. Class Relationships & SOLID in Plain English
+## 1. Class Relationships, DRY/KISS/YAGNI & SOLID
+
+### OOP Class Relationships
 
 - **Association (`uses`):** `Doctor` treats `Patient` (independent lifecycles).
 - **Aggregation (`has-a`, weak ownership):** `Department` has `Employee`s (employees survive if department closes).
 - **Composition (`owns`, strong lifecycle):** `RAGPipeline` owns `Chunker` & `Retriever` (cannot exist independently—**prefer Composition over deep Inheritance!**).
 
-### SOLID Cheat Sheet
+### Core Engineering Heuristics (DRY, KISS, YAGNI)
 
-| Letter | Principle | Practical Python Rule |
-| :---: | :--- | :--- |
-| **S** | **Single Responsibility** | Separate HTTP controllers, business services, and DB repositories |
-| **O** | **Open / Closed** | Add a new LLM provider or payment method by adding a subclass, not editing core `if/elif` branches |
-| **L** | **Liskov Substitution** | Subclasses (`SharePointSource`) must honor the parent `DocumentSource` contract without surprising exceptions |
-| **I** | **Interface Segregation** | Split huge interfaces (`StorageAndEmailAndAuth`) into small focused `Protocol`s |
-| **D** | **Dependency Inversion** | High-level services depend on `Protocol` / `ABC` abstractions, injected at runtime |
+- **DRY (Don't Repeat Yourself):** Centralize business rules (validation, retry logic, token calculation) in one authoritative helper—never duplicate non-trivial logic across endpoints.
+- **KISS (Keep It Simple, Stupid):** Prefer plain functions and straightforward dataclasses over 5 layers of unnecessary factories when requirements are simple.
+- **YAGNI (You Aren't Gonna Need It):** Don't build multi-region plugin engines for hypothetical future requirements before the first client actually needs them.
 
 ---
 
-## 2. High-Value GoF Design Patterns in Python
+## 2. SOLID Principles with Python Examples
+
+| Letter | Principle | Practical Python Rule |
+| :---: | :--- | :--- |
+| **S** | **Single Responsibility** | Each class/module has **one reason to change** (split parsing, business rules, and DB persistence) |
+| **O** | **Open / Closed** | Open for extension, closed for modification—add new variants via subclasses/plugins, not editing existing `if/elif` chains |
+| **L** | **Liskov Substitution** | Any subclass must be safely substitutable for its base class without breaking caller invariants or raising unexpected `NotImplementedError` |
+| **I** | **Interface Segregation** | Keep interfaces (`Protocol`/`ABC`) small and focused so callers aren't forced to implement unused methods |
+| **D** | **Dependency Inversion** | High-level business logic depends on abstractions (`Protocol`/`ABC`), not concrete vendor SDKs |
+
+### S — Single Responsibility Principle (SRP)
+
+```python
+# VIOLATION: One class handles tax rules, DB persistence, AND Slack alerts
+class InvoiceManager:
+    def create(self, amount: float) -> None:
+        total = amount * 1.18
+        # save to Postgres...
+        # send Slack webhook...
+
+
+# CLEAN: Split each responsibility so DB or alert changes never touch tax math
+class InvoiceCalculator:
+    def total_with_tax(self, amount: float) -> float:
+        return round(amount * 1.18, 2)
+
+
+class InvoiceRepository:
+    def save(self, total: float) -> None:
+        ...
+
+
+class InvoiceNotifier:
+    def notify(self, total: float) -> None:
+        ...
+```
+
+### O — Open / Closed Principle (OCP)
+
+```python
+from abc import ABC, abstractmethod
+
+
+# VIOLATION: Editing apply_discount() every time Sales invents a tier
+def apply_discount_bad(tier: str, price: float) -> float:
+    if tier == "vip":
+        return price * 0.8
+    elif tier == "startup":
+        return price * 0.9
+    return price
+
+
+# CLEAN: Add new tiers by adding a PricingRule subclass; core code stays untouched
+class PricingRule(ABC):
+    @abstractmethod
+    def apply(self, price: float) -> float: ...
+
+
+class VipPricing(PricingRule):
+    def apply(self, price: float) -> float:
+        return price * 0.8
+
+
+def calculate_final_price(price: float, rule: PricingRule) -> float:
+    return rule.apply(price)
+```
+
+### L — Liskov Substitution Principle (LSP)
+
+```python
+# VIOLATION: ReadOnlySharePoint breaks callers expecting DocumentStore.write() to work
+class DocumentStore:
+    def read(self, key: str) -> str: ...
+    def write(self, key: str, content: str) -> None: ...
+
+
+class ReadOnlySharePointBad(DocumentStore):
+    def write(self, key: str, content: str) -> None:
+        raise NotImplementedError("Cannot write!")  # Breaks LSP when substituted!
+
+
+# CLEAN: Only inherit capabilities the subtype genuinely honors
+class ReadableStore(ABC):
+    @abstractmethod
+    def read(self, key: str) -> str: ...
+
+
+class WritableStore(ReadableStore):
+    @abstractmethod
+    def write(self, key: str, content: str) -> None: ...
+```
+
+### I — Interface Segregation Principle (ISP)
+
+```python
+from typing import Protocol
+
+
+# VIOLATION: Forcing a local BM25 retriever to implement generate_chat() and transcribe_audio()
+class MonolithicAIClient(Protocol):
+    def embed(self, text: str) -> list[float]: ...
+    def generate_chat(self, prompt: str) -> str: ...
+    def transcribe_audio(self, audio: bytes) -> str: ...
+
+
+# CLEAN: Small focused Protocols (clients implement only what they actually support)
+class Embedder(Protocol):
+    def embed(self, text: str) -> list[float]: ...
+
+
+class ChatModel(Protocol):
+    def generate_chat(self, prompt: str) -> str: ...
+```
+
+### D — Dependency Inversion Principle (DIP)
+
+```python
+# VIOLATION: AlertService constructs concrete SlackClient() internally (hard to test or swap)
+class AlertServiceBad:
+    def __init__(self) -> None:
+        self.client = SlackWebhookClient()  # Tightly coupled!
+
+
+# CLEAN: AlertService depends on an abstraction injected from outside
+class Notifier(Protocol):
+    def send(self, msg: str) -> None: ...
+
+
+class AlertService:
+    def __init__(self, notifier: Notifier) -> None:
+        self._notifier = notifier  # Inject SlackNotifier in prod, FakeNotifier in pytest
+
+    def trigger(self, incident: str) -> None:
+        self._notifier.send(f"ALERT: {incident}")
+```
+
+---
+
+## 3. High-Value GoF Design Patterns in Python
 
 ### Strategy + Factory Pattern (Open/Closed Connector Routing)
 
@@ -85,7 +221,7 @@ class ChunkerFactory:
 
 ---
 
-## 3. Thread-Safe Concurrency Patterns in Python
+## 4. Thread-Safe Concurrency Patterns in Python
 
 ### Bounded Producer–Consumer + Thread Pool
 
