@@ -401,4 +401,4 @@ Container orchestrators (Azure Container Apps, Kubernetes, AWS ECS/ALB) poll `/h
 
 ---
 
-**Next:** [Phase 2 Overview & Syllabus →](/roadmap/phase-02-backend-apis-databases/) *(Module 2.3 API Integration coming next)*
+**Next:** [2.3 API Integration →](/roadmap/phase-02-backend-apis-databases/03-api-integration)

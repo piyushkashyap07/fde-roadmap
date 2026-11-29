@@ -92,6 +92,26 @@ export default withMermaid(
                 text: '2.2 API Development with FastAPI',
                 link: '/roadmap/phase-02-backend-apis-databases/02-api-development-with-fastapi',
               },
+              {
+                text: '2.3 API Integration',
+                link: '/roadmap/phase-02-backend-apis-databases/03-api-integration',
+              },
+              {
+                text: '2.4 Databases & SQL',
+                link: '/roadmap/phase-02-backend-apis-databases/04-databases-and-sql',
+              },
+              {
+                text: '2.5 PostgreSQL & SQLAlchemy',
+                link: '/roadmap/phase-02-backend-apis-databases/05-postgresql',
+              },
+              {
+                text: '2.6 Redis & MongoDB',
+                link: '/roadmap/phase-02-backend-apis-databases/06-other-databases',
+              },
+              {
+                text: '2.7 Data Pipelines & Ingestion',
+                link: '/roadmap/phase-02-backend-apis-databases/07-data-pipelines-and-ingestion',
+              },
             ],
           },
           {
