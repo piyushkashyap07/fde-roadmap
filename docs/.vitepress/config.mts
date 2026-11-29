@@ -179,41 +179,89 @@ export default withMermaid(
 
         '/dsa/': [
           {
-            text: 'DSA Question Bank',
-            items: [{ text: 'How to Use This Bank', link: '/dsa/' }],
+            text: 'DSA 150 Question Bank',
+            items: [{ text: 'All 18 Patterns (150 Problems)', link: '/dsa/' }],
           },
           {
-            text: 'Arrays & Hashing',
+            text: 'Arrays & Hashing (9/9)',
             collapsed: false,
             items: [
-              { text: 'Pattern Overview (9 Problems)', link: '/dsa/arrays-and-hashing/' },
+              { text: 'Pattern Overview', link: '/dsa/arrays-and-hashing/' },
               {
                 text: '217. Contains Duplicate',
                 link: '/dsa/arrays-and-hashing/01-contains-duplicate',
               },
               {
+                text: '242. Valid Anagram',
+                link: '/dsa/arrays-and-hashing/02-valid-anagram',
+              },
+              {
                 text: '1. Two Sum',
                 link: '/dsa/arrays-and-hashing/03-two-sum',
+              },
+              {
+                text: '49. Group Anagrams',
+                link: '/dsa/arrays-and-hashing/04-group-anagrams',
+              },
+              {
+                text: '347. Top K Frequent Elements',
+                link: '/dsa/arrays-and-hashing/05-top-k-frequent-elements',
+              },
+              {
+                text: '238. Product of Array Except Self',
+                link: '/dsa/arrays-and-hashing/06-product-of-array-except-self',
+              },
+              {
+                text: '36. Valid Sudoku',
+                link: '/dsa/arrays-and-hashing/07-valid-sudoku',
+              },
+              {
+                text: '271. Encode and Decode Strings',
+                link: '/dsa/arrays-and-hashing/08-encode-and-decode-strings',
+              },
+              {
+                text: '128. Longest Consecutive Sequence',
+                link: '/dsa/arrays-and-hashing/09-longest-consecutive-sequence',
               },
             ],
           },
           {
-            text: 'Two Pointers',
-            collapsed: true,
+            text: 'Two Pointers (5/5)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (5 Problems)', link: '/dsa/two-pointers/' },
+              { text: 'Pattern Overview', link: '/dsa/two-pointers/' },
+              {
+                text: '125. Valid Palindrome',
+                link: '/dsa/two-pointers/10-valid-palindrome',
+              },
+              {
+                text: '167. Two Sum II',
+                link: '/dsa/two-pointers/11-two-sum-ii',
+              },
+              {
+                text: '15. 3Sum',
+                link: '/dsa/two-pointers/12-3sum',
+              },
+              {
+                text: '11. Container With Most Water',
+                link: '/dsa/two-pointers/13-container-with-most-water',
+              },
+              {
+                text: '42. Trapping Rain Water',
+                link: '/dsa/two-pointers/14-trapping-rain-water',
+              },
             ],
           },
           {
-            text: 'Sliding Window',
+            text: 'Sliding Window (6)',
             collapsed: true,
             items: [
               { text: 'Pattern Overview (6 Problems)', link: '/dsa/sliding-window/' },
             ],
           },
           {
-            text: 'Stack',
-            collapsed: false,
+            text: 'Stack (7)',
+            collapsed: true,
             items: [
               { text: 'Pattern Overview (7 Problems)', link: '/dsa/stack/' },
               {
@@ -223,15 +271,15 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Binary Search',
+            text: 'Binary Search (7)',
             collapsed: true,
             items: [
               { text: 'Pattern Overview (7 Problems)', link: '/dsa/binary-search/' },
             ],
           },
           {
-            text: 'Linked List & Cache Design',
-            collapsed: false,
+            text: 'Linked List (11)',
+            collapsed: true,
             items: [
               { text: 'Pattern Overview (11 Problems)', link: '/dsa/linked-list/' },
               {
@@ -241,10 +289,73 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Trees, Graphs & DP',
+            text: 'Trees (15)',
+            collapsed: true,
+            items: [{ text: 'Pattern Overview (15 Problems)', link: '/dsa/trees/' }],
+          },
+          {
+            text: 'Tries (3)',
+            collapsed: true,
+            items: [{ text: 'Pattern Overview (3 Problems)', link: '/dsa/tries/' }],
+          },
+          {
+            text: 'Heap / Priority Queue (7)',
             collapsed: true,
             items: [
-              { text: 'Overview (Coming Soon)', link: '/dsa/trees-graphs-dp/' },
+              { text: 'Pattern Overview (7 Problems)', link: '/dsa/heap-priority-queue/' },
+            ],
+          },
+          {
+            text: 'Backtracking (9)',
+            collapsed: true,
+            items: [
+              { text: 'Pattern Overview (9 Problems)', link: '/dsa/backtracking/' },
+            ],
+          },
+          {
+            text: 'Graphs (13)',
+            collapsed: true,
+            items: [{ text: 'Pattern Overview (13 Problems)', link: '/dsa/graphs/' }],
+          },
+          {
+            text: 'Advanced Graphs (6)',
+            collapsed: true,
+            items: [
+              { text: 'Pattern Overview (6 Problems)', link: '/dsa/advanced-graphs/' },
+            ],
+          },
+          {
+            text: '1-D Dynamic Programming (12)',
+            collapsed: true,
+            items: [{ text: 'Pattern Overview (12 Problems)', link: '/dsa/1d-dp/' }],
+          },
+          {
+            text: '2-D Dynamic Programming (11)',
+            collapsed: true,
+            items: [{ text: 'Pattern Overview (11 Problems)', link: '/dsa/2d-dp/' }],
+          },
+          {
+            text: 'Greedy (8)',
+            collapsed: true,
+            items: [{ text: 'Pattern Overview (8 Problems)', link: '/dsa/greedy/' }],
+          },
+          {
+            text: 'Intervals (6)',
+            collapsed: true,
+            items: [{ text: 'Pattern Overview (6 Problems)', link: '/dsa/intervals/' }],
+          },
+          {
+            text: 'Math & Geometry (8)',
+            collapsed: true,
+            items: [
+              { text: 'Pattern Overview (8 Problems)', link: '/dsa/math-and-geometry/' },
+            ],
+          },
+          {
+            text: 'Bit Manipulation (7)',
+            collapsed: true,
+            items: [
+              { text: 'Pattern Overview (7 Problems)', link: '/dsa/bit-manipulation/' },
             ],
           },
           {
