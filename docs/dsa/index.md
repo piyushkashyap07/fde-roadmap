@@ -21,8 +21,8 @@ Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramm
 | 2 | **Two Pointers** | 5 | **All 5 Guides Live** | [Open Track →](/dsa/two-pointers/) |
 | 3 | **Sliding Window** | 6 | **All 6 Guides Live** | [Open Track →](/dsa/sliding-window/) |
 | 4 | **Stack** | 7 | **All 7 Guides Live** | [Open Track →](/dsa/stack/) |
-| 5 | **Binary Search** | 7 | Playlist Indexed | [Open Track →](/dsa/binary-search/) |
-| 6 | **Linked List & Cache Design** | 11 | **1 Worked + Full List** | [Open Track →](/dsa/linked-list/) |
+| 5 | **Binary Search** | 7 | **All 7 Guides Live** | [Open Track →](/dsa/binary-search/) |
+| 6 | **Linked List & Cache Design** | 11 | **All 11 Guides Live** | [Open Track →](/dsa/linked-list/) |
 | 7 | **Trees** | 15 | Playlist Indexed | [Open Track →](/dsa/trees/) |
 | 8 | **Tries** | 3 | Playlist Indexed | [Open Track →](/dsa/tries/) |
 | 9 | **Heap / Priority Queue** | 7 | Playlist Indexed | [Open Track →](/dsa/heap-priority-queue/) |

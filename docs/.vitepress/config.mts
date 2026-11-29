@@ -319,20 +319,88 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Binary Search (7)',
-            collapsed: true,
+            text: 'Binary Search (7/7)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (7 Problems)', link: '/dsa/binary-search/' },
+              { text: 'Pattern Overview', link: '/dsa/binary-search/' },
+              {
+                text: '704. Binary Search',
+                link: '/dsa/binary-search/28-binary-search',
+              },
+              {
+                text: '74. Search a 2D Matrix',
+                link: '/dsa/binary-search/29-search-a-2d-matrix',
+              },
+              {
+                text: '875. Koko Eating Bananas',
+                link: '/dsa/binary-search/30-koko-eating-bananas',
+              },
+              {
+                text: '33. Search in Rotated Sorted Array',
+                link: '/dsa/binary-search/31-search-in-rotated-sorted-array',
+              },
+              {
+                text: '153. Find Min in Rotated Sorted Array',
+                link: '/dsa/binary-search/32-find-minimum-in-rotated-sorted-array',
+              },
+              {
+                text: '981. Time Based Key-Value Store',
+                link: '/dsa/binary-search/33-time-based-key-value-store',
+              },
+              {
+                text: '4. Median of Two Sorted Arrays',
+                link: '/dsa/binary-search/34-median-of-two-sorted-arrays',
+              },
             ],
           },
           {
-            text: 'Linked List (11)',
-            collapsed: true,
+            text: 'Linked List (11/11)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (11 Problems)', link: '/dsa/linked-list/' },
+              { text: 'Pattern Overview', link: '/dsa/linked-list/' },
+              {
+                text: '206. Reverse Linked List',
+                link: '/dsa/linked-list/35-reverse-linked-list',
+              },
+              {
+                text: '21. Merge Two Sorted Lists',
+                link: '/dsa/linked-list/36-merge-two-sorted-lists',
+              },
+              {
+                text: '143. Reorder List',
+                link: '/dsa/linked-list/37-reorder-list',
+              },
+              {
+                text: '19. Remove Nth Node From End',
+                link: '/dsa/linked-list/38-remove-nth-node-from-end-of-list',
+              },
+              {
+                text: '138. Copy List with Random Pointer',
+                link: '/dsa/linked-list/39-copy-list-with-random-pointer',
+              },
+              {
+                text: '2. Add Two Numbers',
+                link: '/dsa/linked-list/40-add-two-numbers',
+              },
+              {
+                text: '141. Linked List Cycle',
+                link: '/dsa/linked-list/41-linked-list-cycle',
+              },
+              {
+                text: '287. Find the Duplicate Number',
+                link: '/dsa/linked-list/42-find-the-duplicate-number',
+              },
               {
                 text: '146. LRU Cache',
                 link: '/dsa/linked-list/43-lru-cache',
+              },
+              {
+                text: '23. Merge K Sorted Lists',
+                link: '/dsa/linked-list/44-merge-k-sorted-lists',
+              },
+              {
+                text: '25. Reverse Nodes in K-Group',
+                link: '/dsa/linked-list/45-reverse-nodes-in-k-group',
               },
             ],
           },
