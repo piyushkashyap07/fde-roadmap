@@ -9,10 +9,10 @@
 | **1.1** | **Python Fundamentals** (types, control flow, functions, comprehensions, files, exceptions, `venv`) | **Live** | [Open 1.1 →](/roadmap/phase-01-foundations/01-python-fundamentals) |
 | **1.2** | **Intermediate Python** (OOP, type hints, dataclasses, Pydantic, iterators/generators, decorators, `async/await`) | **Live** | [Open 1.2 →](/roadmap/phase-01-foundations/02-intermediate-python) |
 | **1.3** | **Data Structures & Algorithms** (lists, hash maps, sets, stacks, queues, trees, Big-O) | **Live** | [Open 1.3 →](/roadmap/phase-01-foundations/03-data-structures-and-complexity) |
-| **1.4** | **Clean & Professional Code** (modular design, DRY/SOLID, logging, config, `pyproject.toml`, Ruff) | Coming Soon | — |
-| **1.5** | **Testing** (unit vs. integration, `pytest`, fixtures, mocking, coverage) | Coming Soon | — |
-| **1.6** | **Git & GitHub** (`init/add/commit`, branches, merge/rebase, PRs, conflicts, `.gitignore`) | Coming Soon | — |
-| **1.7** | **Linux & Command Line** (filesystem, permissions, processes, SSH, `grep/find/curl`, DNS/HTTP/HTTPS) | Coming Soon | — |
+| **1.4** | **Clean & Professional Code** (modular design, DRY/SOLID, logging, config, `pyproject.toml`, Ruff) | **Live** | [Open 1.4 →](/roadmap/phase-01-foundations/04-clean-and-professional-code) |
+| **1.5** | **Testing** (unit vs. integration, `pytest`, fixtures, mocking, coverage) | **Live** | [Open 1.5 →](/roadmap/phase-01-foundations/05-testing) |
+| **1.6** | **Git & GitHub** (`init/add/commit`, branches, merge/rebase, PRs, conflicts, `.gitignore`) | **Live** | [Open 1.6 →](/roadmap/phase-01-foundations/06-git-and-github) |
+| **1.7** | **Linux & Command Line** (filesystem, permissions, processes, SSH, `grep/find/curl`, DNS/HTTP/HTTPS) | **Live** | [Open 1.7 →](/roadmap/phase-01-foundations/07-linux-and-command-line) |
 
 ---
 

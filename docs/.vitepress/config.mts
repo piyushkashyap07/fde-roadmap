@@ -74,6 +74,22 @@ export default withMermaid(
                 text: '1.3 Data Structures & Big-O',
                 link: '/roadmap/phase-01-foundations/03-data-structures-and-complexity',
               },
+              {
+                text: '1.4 Clean & Professional Code',
+                link: '/roadmap/phase-01-foundations/04-clean-and-professional-code',
+              },
+              {
+                text: '1.5 Testing with pytest',
+                link: '/roadmap/phase-01-foundations/05-testing',
+              },
+              {
+                text: '1.6 Git & GitHub',
+                link: '/roadmap/phase-01-foundations/06-git-and-github',
+              },
+              {
+                text: '1.7 Linux & Command Line',
+                link: '/roadmap/phase-01-foundations/07-linux-and-command-line',
+              },
             ],
           },
           {
