@@ -23,8 +23,8 @@ features:
     details: "Python-only and Azure-first (with AWS & GCP equivalents), covering document-level RAG permissions, evaluations, LLMOps, and BRD/SDD/SOW/ROI delivery."
   - title: "DSA + FDE Coding Practice"
     details: "Pattern-grouped LeetCode problems with intuition, brute-force vs. optimal Python solutions tucked inside collapsible blocks, and direct practice links."
-  - title: "Cloneable Capstone Projects"
-    details: "Every phase ends with a build checkpoint and cloneable starter repo designed with customization challenges so your portfolio stands out."
+  - title: "3 Original Flagship Capstones"
+    details: "No shallow tutorial clones: build 3 enterprise-grade projects (Data/ML Pipeline, Permission-Aware RAG, HITL MCP Agent) with full code, evals, and case studies."
 ---
 
 ## Why This Exists
