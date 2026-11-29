@@ -83,3 +83,7 @@ Where an LLM *can* help: summarizing flagged fraud alerts for human analysts *af
 ::: details Show Answer
 Lower the **decision probability threshold** (e.g., from `0.50` down to `0.30` using the Precision-Recall curve). More items will be flagged as positive—raising **Recall** at the cost of some **Precision**—and let the client pick the exact operating point based on business cost.
 :::
+
+---
+
+**Next:** [3.2 AI & LLM Basics →](/roadmap/phase-03-ml-and-llm-engineering/02-ai-and-llm-basics)

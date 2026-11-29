@@ -143,6 +143,30 @@ export default withMermaid(
                 text: '3.1 Classical ML & Evaluation',
                 link: '/roadmap/phase-03-ml-and-llm-engineering/01-classical-ml-and-evaluation',
               },
+              {
+                text: '3.2 AI & LLM Basics',
+                link: '/roadmap/phase-03-ml-and-llm-engineering/02-ai-and-llm-basics',
+              },
+              {
+                text: '3.3 LLM API Usage',
+                link: '/roadmap/phase-03-ml-and-llm-engineering/03-llm-api-usage',
+              },
+              {
+                text: '3.4 Prompt Engineering',
+                link: '/roadmap/phase-03-ml-and-llm-engineering/04-prompt-engineering',
+              },
+              {
+                text: '3.5 Structured Outputs',
+                link: '/roadmap/phase-03-ml-and-llm-engineering/05-structured-outputs',
+              },
+              {
+                text: '3.6 Context Engineering',
+                link: '/roadmap/phase-03-ml-and-llm-engineering/06-context-engineering',
+              },
+              {
+                text: '3.7 LLM Application Design',
+                link: '/roadmap/phase-03-ml-and-llm-engineering/07-llm-application-design',
+              },
             ],
           },
           {

@@ -30,7 +30,7 @@ flowchart LR
 | :---: | :--- | :--- | :--- |
 | **[Phase 1](/roadmap/phase-01-foundations/)** | Programming & Software Engineering Foundations | Python, pytest, Git, Linux | **All 7 Live** |
 | **[Phase 2](/roadmap/phase-02-backend-apis-databases/)** | Backend Engineering, APIs & Databases | FastAPI, PostgreSQL, Redis, ETL | **All 7 Live** |
-| **[Phase 3](/roadmap/phase-03-ml-and-llm-engineering/)** | Classical ML & LLM Engineering Foundations | scikit-learn, XGBoost, LLM APIs, Pydantic | **Starter Live** |
+| **[Phase 3](/roadmap/phase-03-ml-and-llm-engineering/)** | Classical ML & LLM Engineering Foundations | scikit-learn, XGBoost, LLM APIs, Pydantic | **All 7 Live** |
 | **[Phase 4](/roadmap/phase-04-rag/)** | RAG (Retrieval-Augmented Generation) | pgvector, Qdrant, Hybrid Search, RAGAS | Coming Soon |
 | **[Phase 5](/roadmap/phase-05-multimodal-and-knowledge-graphs/)** | Multimodal AI & Knowledge Graphs | VLMs, OCR, Speech, Neo4j, GraphRAG | Coming Soon |
 | **[Phase 6](/roadmap/phase-06-ai-agents/)** | AI Agents & Agentic Workflows | Tool Calling, LangGraph, HITL | Coming Soon |
