@@ -1,5 +1,9 @@
 # Flagship FDE Capstone Projects (3 Production Builds)
 
+::: info Status: Coming Soon
+The architecture specs below are finalized. Full original source code repositories, tests, and Azure deployment walkthroughs for these 3 flagship projects are coming soon.
+:::
+
 Big Tech Forward Deployed Engineer teams (**Palantir, OpenAI, Anthropic, Scale AI, Databricks**) do **not** want 10 shallow tutorial clones. They want **depth over volume**: **3 original, end-to-end systems** that solve messy enterprise problems under real constraints—latency, dirty schemas, document-level permissions, evaluations, and ROI.
 
 Instead of duplicating generic YouTube demos, this roadmap focuses on **3 original capstone projects** (with full original code, tests, architecture diagrams, and customization challenges):

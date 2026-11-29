@@ -259,7 +259,9 @@ export default withMermaid(
         '/projects/': [
           {
             text: 'Capstone Projects',
-            items: [{ text: 'Cloneable Demo Repos', link: '/projects/' }],
+            items: [
+              { text: '3 Flagship Projects (Coming Soon)', link: '/projects/' },
+            ],
           },
         ],
       },
