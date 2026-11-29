@@ -405,14 +405,90 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Trees (15)',
-            collapsed: true,
-            items: [{ text: 'Pattern Overview (15 Problems)', link: '/dsa/trees/' }],
+            text: 'Trees (15/15)',
+            collapsed: false,
+            items: [
+              { text: 'Pattern Overview', link: '/dsa/trees/' },
+              {
+                text: '226. Invert Binary Tree',
+                link: '/dsa/trees/46-invert-binary-tree',
+              },
+              {
+                text: '104. Maximum Depth of Binary Tree',
+                link: '/dsa/trees/47-maximum-depth-of-binary-tree',
+              },
+              {
+                text: '543. Diameter of Binary Tree',
+                link: '/dsa/trees/48-diameter-of-binary-tree',
+              },
+              {
+                text: '110. Balanced Binary Tree',
+                link: '/dsa/trees/49-balanced-binary-tree',
+              },
+              {
+                text: '100. Same Tree',
+                link: '/dsa/trees/50-same-tree',
+              },
+              {
+                text: '572. Subtree of Another Tree',
+                link: '/dsa/trees/51-subtree-of-another-tree',
+              },
+              {
+                text: '235. Lowest Common Ancestor of BST',
+                link: '/dsa/trees/52-lowest-common-ancestor-of-a-bst',
+              },
+              {
+                text: '102. Level Order Traversal',
+                link: '/dsa/trees/53-binary-tree-level-order-traversal',
+              },
+              {
+                text: '199. Binary Tree Right Side View',
+                link: '/dsa/trees/54-binary-tree-right-side-view',
+              },
+              {
+                text: '1448. Count Good Nodes',
+                link: '/dsa/trees/55-count-good-nodes-in-binary-tree',
+              },
+              {
+                text: '98. Validate Binary Search Tree',
+                link: '/dsa/trees/56-validate-binary-search-tree',
+              },
+              {
+                text: '230. Kth Smallest Element in BST',
+                link: '/dsa/trees/57-kth-smallest-element-in-a-bst',
+              },
+              {
+                text: '105. Construct Tree Preorder/Inorder',
+                link: '/dsa/trees/58-construct-binary-tree-from-preorder-and-inorder',
+              },
+              {
+                text: '124. Binary Tree Max Path Sum',
+                link: '/dsa/trees/59-binary-tree-maximum-path-sum',
+              },
+              {
+                text: '297. Serialize & Deserialize Tree',
+                link: '/dsa/trees/60-serialize-and-deserialize-binary-tree',
+              },
+            ],
           },
           {
-            text: 'Tries (3)',
-            collapsed: true,
-            items: [{ text: 'Pattern Overview (3 Problems)', link: '/dsa/tries/' }],
+            text: 'Tries (3/3)',
+            collapsed: false,
+            items: [
+              { text: 'Pattern Overview', link: '/dsa/tries/' },
+              {
+                text: '208. Implement Trie',
+                link: '/dsa/tries/61-implement-trie',
+              },
+              {
+                text: '211. Add & Search Words',
+                link: '/dsa/tries/62-design-add-and-search-words',
+              },
+              {
+                text: '212. Word Search II',
+                link: '/dsa/tries/63-word-search-ii',
+              },
+            ],
           },
           {
             text: 'Heap / Priority Queue (7)',

@@ -23,8 +23,8 @@ Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramm
 | 4 | **Stack** | 7 | **All 7 Guides Live** | [Open Track →](/dsa/stack/) |
 | 5 | **Binary Search** | 7 | **All 7 Guides Live** | [Open Track →](/dsa/binary-search/) |
 | 6 | **Linked List & Cache Design** | 11 | **All 11 Guides Live** | [Open Track →](/dsa/linked-list/) |
-| 7 | **Trees** | 15 | Playlist Indexed | [Open Track →](/dsa/trees/) |
-| 8 | **Tries** | 3 | Playlist Indexed | [Open Track →](/dsa/tries/) |
+| 7 | **Trees** | 15 | **All 15 Guides Live** | [Open Track →](/dsa/trees/) |
+| 8 | **Tries** | 3 | **All 3 Guides Live** | [Open Track →](/dsa/tries/) |
 | 9 | **Heap / Priority Queue** | 7 | Playlist Indexed | [Open Track →](/dsa/heap-priority-queue/) |
 | 10 | **Backtracking** | 9 | Playlist Indexed | [Open Track →](/dsa/backtracking/) |
 | 11 | **Graphs** | 13 | Playlist Indexed | [Open Track →](/dsa/graphs/) |
