@@ -29,8 +29,8 @@ Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramm
 | 10 | **Backtracking** | 9 | **All 9 Guides Live** | [Open Track →](/dsa/backtracking/) |
 | 11 | **Graphs** | 13 | **All 13 Guides Live** | [Open Track →](/dsa/graphs/) |
 | 12 | **Advanced Graphs** | 6 | **All 6 Guides Live** | [Open Track →](/dsa/advanced-graphs/) |
-| 13 | **1-D Dynamic Programming** | 12 | Playlist Indexed | [Open Track →](/dsa/1d-dp/) |
-| 14 | **2-D Dynamic Programming** | 11 | Playlist Indexed | [Open Track →](/dsa/2d-dp/) |
+| 13 | **1-D Dynamic Programming** | 12 | **All 12 Guides Live** | [Open Track →](/dsa/1d-dp/) |
+| 14 | **2-D Dynamic Programming** | 11 | **All 11 Guides Live** | [Open Track →](/dsa/2d-dp/) |
 | 15 | **Greedy** | 8 | Playlist Indexed | [Open Track →](/dsa/greedy/) |
 | 16 | **Intervals** | 6 | Playlist Indexed | [Open Track →](/dsa/intervals/) |
 | 17 | **Math & Geometry** | 8 | Playlist Indexed | [Open Track →](/dsa/math-and-geometry/) |

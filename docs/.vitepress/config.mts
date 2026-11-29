@@ -659,14 +659,110 @@ export default withMermaid(
             ],
           },
           {
-            text: '1-D Dynamic Programming (12)',
-            collapsed: true,
-            items: [{ text: 'Pattern Overview (12 Problems)', link: '/dsa/1d-dp/' }],
+            text: '1-D Dynamic Programming (12/12)',
+            collapsed: false,
+            items: [
+              { text: 'Pattern Overview', link: '/dsa/1d-dp/' },
+              {
+                text: '70. Climbing Stairs',
+                link: '/dsa/1d-dp/99-climbing-stairs',
+              },
+              {
+                text: '746. Min Cost Climbing Stairs',
+                link: '/dsa/1d-dp/100-min-cost-climbing-stairs',
+              },
+              {
+                text: '198. House Robber',
+                link: '/dsa/1d-dp/101-house-robber',
+              },
+              {
+                text: '213. House Robber II',
+                link: '/dsa/1d-dp/102-house-robber-ii',
+              },
+              {
+                text: '5. Longest Palindromic Substring',
+                link: '/dsa/1d-dp/103-longest-palindromic-substring',
+              },
+              {
+                text: '647. Palindromic Substrings',
+                link: '/dsa/1d-dp/104-palindromic-substrings',
+              },
+              {
+                text: '91. Decode Ways',
+                link: '/dsa/1d-dp/105-decode-ways',
+              },
+              {
+                text: '322. Coin Change',
+                link: '/dsa/1d-dp/106-coin-change',
+              },
+              {
+                text: '152. Maximum Product Subarray',
+                link: '/dsa/1d-dp/107-maximum-product-subarray',
+              },
+              {
+                text: '139. Word Break',
+                link: '/dsa/1d-dp/108-word-break',
+              },
+              {
+                text: '300. Longest Increasing Subsequence',
+                link: '/dsa/1d-dp/109-longest-increasing-subsequence',
+              },
+              {
+                text: '416. Partition Equal Subset Sum',
+                link: '/dsa/1d-dp/110-partition-equal-subset-sum',
+              },
+            ],
           },
           {
-            text: '2-D Dynamic Programming (11)',
-            collapsed: true,
-            items: [{ text: 'Pattern Overview (11 Problems)', link: '/dsa/2d-dp/' }],
+            text: '2-D Dynamic Programming (11/11)',
+            collapsed: false,
+            items: [
+              { text: 'Pattern Overview', link: '/dsa/2d-dp/' },
+              {
+                text: '62. Unique Paths',
+                link: '/dsa/2d-dp/111-unique-paths',
+              },
+              {
+                text: '1143. Longest Common Subsequence',
+                link: '/dsa/2d-dp/112-longest-common-subsequence',
+              },
+              {
+                text: '309. Stock with Cooldown',
+                link: '/dsa/2d-dp/113-best-time-to-buy-and-sell-stock-with-cooldown',
+              },
+              {
+                text: '518. Coin Change II',
+                link: '/dsa/2d-dp/114-coin-change-ii',
+              },
+              {
+                text: '494. Target Sum',
+                link: '/dsa/2d-dp/115-target-sum',
+              },
+              {
+                text: '97. Interleaving String',
+                link: '/dsa/2d-dp/116-interleaving-string',
+              },
+              {
+                text: '329. Longest Increasing Path',
+                link: '/dsa/2d-dp/117-longest-increasing-path-in-a-matrix',
+              },
+              {
+                text: '115. Distinct Subsequences',
+                link: '/dsa/2d-dp/118-distinct-subsequences',
+              },
+              {
+                text: '72. Edit Distance',
+                link: '/dsa/2d-dp/119-edit-distance',
+              },
+              {
+                text: '312. Burst Balloons',
+                link: '/dsa/2d-dp/120-burst-balloons',
+              },
+              {
+                text: '10. Regular Expression Matching',
+                link: '/dsa/2d-dp/121-regular-expression-matching',
+              },
+            ],
           },
           {
             text: 'Greedy (8)',
