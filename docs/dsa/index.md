@@ -27,8 +27,8 @@ Solve **2–3 problems per week** here alongside Phases 1–11 rather than cramm
 | 8 | **Tries** | 3 | **All 3 Guides Live** | [Open Track →](/dsa/tries/) |
 | 9 | **Heap / Priority Queue** | 7 | **All 7 Guides Live** | [Open Track →](/dsa/heap-priority-queue/) |
 | 10 | **Backtracking** | 9 | **All 9 Guides Live** | [Open Track →](/dsa/backtracking/) |
-| 11 | **Graphs** | 13 | Playlist Indexed | [Open Track →](/dsa/graphs/) |
-| 12 | **Advanced Graphs** | 6 | Playlist Indexed | [Open Track →](/dsa/advanced-graphs/) |
+| 11 | **Graphs** | 13 | **All 13 Guides Live** | [Open Track →](/dsa/graphs/) |
+| 12 | **Advanced Graphs** | 6 | **All 6 Guides Live** | [Open Track →](/dsa/advanced-graphs/) |
 | 13 | **1-D Dynamic Programming** | 12 | Playlist Indexed | [Open Track →](/dsa/1d-dp/) |
 | 14 | **2-D Dynamic Programming** | 11 | Playlist Indexed | [Open Track →](/dsa/2d-dp/) |
 | 15 | **Greedy** | 8 | Playlist Indexed | [Open Track →](/dsa/greedy/) |

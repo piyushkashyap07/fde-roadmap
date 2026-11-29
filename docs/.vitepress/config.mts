@@ -569,15 +569,93 @@ export default withMermaid(
             ],
           },
           {
-            text: 'Graphs (13)',
-            collapsed: true,
-            items: [{ text: 'Pattern Overview (13 Problems)', link: '/dsa/graphs/' }],
+            text: 'Graphs (13/13)',
+            collapsed: false,
+            items: [
+              { text: 'Pattern Overview', link: '/dsa/graphs/' },
+              {
+                text: '200. Number of Islands',
+                link: '/dsa/graphs/80-number-of-islands',
+              },
+              {
+                text: '133. Clone Graph',
+                link: '/dsa/graphs/81-clone-graph',
+              },
+              {
+                text: '695. Max Area of Island',
+                link: '/dsa/graphs/82-max-area-of-island',
+              },
+              {
+                text: '417. Pacific Atlantic Water Flow',
+                link: '/dsa/graphs/83-pacific-atlantic-water-flow',
+              },
+              {
+                text: '130. Surrounded Regions',
+                link: '/dsa/graphs/84-surrounded-regions',
+              },
+              {
+                text: '994. Rotting Oranges',
+                link: '/dsa/graphs/85-rotting-oranges',
+              },
+              {
+                text: '286. Walls and Gates',
+                link: '/dsa/graphs/86-walls-and-gates',
+              },
+              {
+                text: '207. Course Schedule',
+                link: '/dsa/graphs/87-course-schedule',
+              },
+              {
+                text: '210. Course Schedule II',
+                link: '/dsa/graphs/88-course-schedule-ii',
+              },
+              {
+                text: '684. Redundant Connection',
+                link: '/dsa/graphs/89-redundant-connection',
+              },
+              {
+                text: '323. Connected Components',
+                link: '/dsa/graphs/90-number-of-connected-components',
+              },
+              {
+                text: '261. Graph Valid Tree',
+                link: '/dsa/graphs/91-graph-valid-tree',
+              },
+              {
+                text: '127. Word Ladder',
+                link: '/dsa/graphs/92-word-ladder',
+              },
+            ],
           },
           {
-            text: 'Advanced Graphs (6)',
-            collapsed: true,
+            text: 'Advanced Graphs (6/6)',
+            collapsed: false,
             items: [
-              { text: 'Pattern Overview (6 Problems)', link: '/dsa/advanced-graphs/' },
+              { text: 'Pattern Overview', link: '/dsa/advanced-graphs/' },
+              {
+                text: '332. Reconstruct Itinerary',
+                link: '/dsa/advanced-graphs/93-reconstruct-itinerary',
+              },
+              {
+                text: '1584. Min Cost to Connect Points',
+                link: '/dsa/advanced-graphs/94-min-cost-to-connect-all-points',
+              },
+              {
+                text: '743. Network Delay Time',
+                link: '/dsa/advanced-graphs/95-network-delay-time',
+              },
+              {
+                text: '778. Swim in Rising Water',
+                link: '/dsa/advanced-graphs/96-swim-in-rising-water',
+              },
+              {
+                text: '269. Alien Dictionary',
+                link: '/dsa/advanced-graphs/97-alien-dictionary',
+              },
+              {
+                text: '787. Cheapest Flights Within K Stops',
+                link: '/dsa/advanced-graphs/98-cheapest-flights-within-k-stops',
+              },
             ],
           },
           {
