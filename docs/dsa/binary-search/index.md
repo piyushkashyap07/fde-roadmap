@@ -1,6 +1,6 @@
 # Binary Search
 
-Binary search cuts search spaces in half ($O(\log n)$)—not just on sorted arrays, but on **monotonic answer spaces** (like *Koko Eating Bananas*) and **time-versioned key-value stores**.
+Binary search cuts search spaces in half (`O(log n)`)—not just on sorted arrays, but on **monotonic answer spaces** (like *Koko Eating Bananas*) and **time-versioned key-value stores**.
 
 ## Problem List
 

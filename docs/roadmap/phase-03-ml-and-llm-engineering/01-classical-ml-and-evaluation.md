@@ -35,8 +35,8 @@ flowchart TD
 
 | Metric | Formula / Meaning | When FDEs Prioritize It |
 | :--- | :--- | :--- |
-| **Precision** | $\frac{TP}{TP + FP}$ — Of predicted positives, how many were right? | **False alarms are costly** (blocking legitimate payments, auto-closing valid tickets) |
-| **Recall** | $\frac{TP}{TP + FN}$ — Of actual positives, how many did we catch? | **Missing a case is dangerous** (fraud detection, medical triage, security alerts) |
+| **Precision** | `TP / (TP + FP)` — Of predicted positives, how many were right? | **False alarms are costly** (blocking legitimate payments, auto-closing valid tickets) |
+| **Recall** | `TP / (TP + FN)` — Of actual positives, how many did we catch? | **Missing a case is dangerous** (fraud detection, medical triage, security alerts) |
 | **F1-Score** | Harmonic mean of Precision & Recall | Imbalanced classes where both FP and FN matter |
 | **ROC-AUC** | Ranking quality across all probability thresholds | Comparing models before choosing a deployment threshold |
 

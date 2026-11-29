@@ -1,6 +1,6 @@
 # Arrays & Hashing
 
-Arrays, `set`, and `dict` (hash map) problems account for a huge share of FDE screening rounds—especially deduplication, frequency counting, and grouping records in $O(n)$ time.
+Arrays, `set`, and `dict` (hash map) problems account for a huge share of FDE screening rounds—especially deduplication, frequency counting, and grouping records in `O(n)` time.
 
 ## Problem List
 

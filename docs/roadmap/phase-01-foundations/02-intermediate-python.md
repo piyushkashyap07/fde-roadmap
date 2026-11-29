@@ -91,7 +91,7 @@ async def embed_batch() -> list[str]:
 
 ### Q2. Why does a generator (`yield`) matter when ingesting 10 GB of enterprise documents for RAG?
 ::: details Show Answer
-A function returning a `list` loads all 10 GB into RAM before processing starts (risking Out-Of-Memory crashes). A **generator (`yield`)** streams one document or chunk at a time in **$O(1)$ memory**, letting you chunk, embed, and upsert incrementally.
+A function returning a `list` loads all 10 GB into RAM before processing starts (risking Out-Of-Memory crashes). A **generator (`yield`)** streams one document or chunk at a time in **`O(1)` memory**, letting you chunk, embed, and upsert incrementally.
 :::
 
 ### Q3. An engineer runs `time.sleep(2)` inside an `async def` FastAPI endpoint. What happens under 50 concurrent requests?

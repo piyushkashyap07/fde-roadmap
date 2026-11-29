@@ -10,14 +10,14 @@ Design a Least Recently Used (LRU) cache supporting:
 - `get(key)`: Return the value if present, else `-1` (and mark `key` as most recently used).
 - `put(key, value)`: Insert or update `key`. If capacity is exceeded, evict the **least recently used** key.
 
-**Constraint:** Both operations must run in **$O(1)$ average time**.
+**Constraint:** Both operations must run in **`O(1)` average time**.
 
 ---
 
 ## Intuition: Why Two Data Structures?
 
-- A **`dict`** gives **$O(1)$ key lookup**, but doesn't track recency order on arbitrary middle updates in $O(1)$ like a doubly linked list does.
-- A **Doubly Linked List** gives **$O(1)$ removal and insertion** at both ends when you already hold a pointer to the node, using dummy `left` (LRU) and `right` (MRU) sentinel nodes to eliminate edge-case `None` checks.
+- A **`dict`** gives **`O(1)` key lookup**, but doesn't track recency order on arbitrary middle updates in `O(1)` like a doubly linked list does.
+- A **Doubly Linked List** gives **`O(1)` removal and insertion** at both ends when you already hold a pointer to the node, using dummy `left` (LRU) and `right` (MRU) sentinel nodes to eliminate edge-case `None` checks.
 - Combine them: `cache[key] -> Node(key, val)`.
 
 ```mermaid
@@ -31,7 +31,7 @@ flowchart LR
 
 ## Optimal Python Solution
 
-::: details Optimal Python Solution ($O(1)$ get/put, $O(\text{capacity})$ Space)
+::: details Optimal Python Solution — Time: O(1) get/put, Space: O(capacity)
 ```python
 class Node:
     def __init__(self, key: int = 0, val: int = 0) -> None:

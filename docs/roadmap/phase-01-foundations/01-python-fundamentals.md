@@ -25,7 +25,7 @@ As a Forward Deployed Engineer, you constantly write glue scripts, data ingestio
 | :--- | :---: | :---: | :---: | :--- |
 | `list` | Yes | Yes | Yes | Ordered batch records, API response items |
 | `tuple` | Yes | No | Yes | Fixed config coordinates, safe dict keys |
-| `set` | No | Yes | No | Deduplicating IDs, $O(1)$ membership checks |
+| `set` | No | Yes | No | Deduplicating IDs, `O(1)` membership checks |
 | `dict` | Insertion | Yes | Keys unique | JSON payloads, fast lookup maps, frequency counts |
 
 ### 2. Comprehensions + Safe Dictionary Lookups
@@ -101,7 +101,7 @@ def append_item(item: str, bucket: list[str] | None = None) -> list[str]:
 
 ### Q2. Given 100,000 user IDs in `allowed_ids`, should you store them in a `list` or a `set` for `if user_id in allowed_ids`?
 ::: details Show Answer
-Use a **`set`**. Membership lookup (`x in collection`) is **$O(n)$** in a `list` (linear scan) vs. **$O(1)$ average** in a `set` (hash table). On 100k requests or checks inside a loop, a `list` causes quadratic slowdowns.
+Use a **`set`**. Membership lookup (`x in collection`) is **`O(n)`** in a `list` (linear scan) vs. **`O(1)` average** in a `set` (hash table). On 100k requests or checks inside a loop, a `list` causes quadratic slowdowns.
 :::
 
 ### Q3. Write a one-line comprehension that extracts unique lowercase domain names from a list of emails `["Alice@Azure.com", "bob@azure.com", "bad-email"]` (ignoring malformed entries without `@`).

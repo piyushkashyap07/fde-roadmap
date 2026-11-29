@@ -14,13 +14,13 @@ Given an array of integers `nums` and an integer `target`, return the **indices*
 
 ### 1. Brute Force
 Check every pair `(i, j)` where `i < j` to see if `nums[i] + nums[j] == target`.
-- **Time:** $O(n^2)$ · **Space:** $O(1)$
+- **Time:** `O(n^2)` · **Space:** `O(1)`
 
 ### 2. Optimal: One-Pass Hash Map (`dict`)
 As you visit each number `num` at index `i`, you already know the exact partner you need: `complement = target - num`.
-Instead of scanning the rest of the array for `complement`, check a hash map `{value: index}` of numbers seen *so far* in **$O(1)$ average time**.
+Instead of scanning the rest of the array for `complement`, check a hash map `{value: index}` of numbers seen *so far* in **`O(1)` average time**.
 
-::: details Optimal Python Solution ($O(n)$ Time, $O(n)$ Space)
+::: details Optimal Python Solution — Time: O(n), Space: O(n)
 ```python
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:

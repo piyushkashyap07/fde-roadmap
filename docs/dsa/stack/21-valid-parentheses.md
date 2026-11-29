@@ -21,7 +21,7 @@ Counting `open == close` fails on `"([)]"` because the most recently opened brac
 3. On a closing bracket, check that `stack` is non-empty and `stack[-1] == close_to_open[ch]`; pop if it matches, else return `False`.
 4. At the end, return `len(stack) == 0` (ensuring no unclosed openers remain).
 
-::: details Optimal Python Solution ($O(n)$ Time, $O(n)$ Space)
+::: details Optimal Python Solution — Time: O(n), Space: O(n)
 ```python
 class Solution:
     def isValid(self, s: str) -> bool:

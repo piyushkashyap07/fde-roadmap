@@ -1,6 +1,6 @@
 # Two Pointers
 
-Use two indices (`left`, `right`) moving inward or in the same direction on sorted arrays or strings to eliminate nested $O(n^2)$ loops.
+Use two indices (`left`, `right`) moving inward or in the same direction on sorted arrays or strings to eliminate nested `O(n^2)` loops.
 
 ## Problem List
 

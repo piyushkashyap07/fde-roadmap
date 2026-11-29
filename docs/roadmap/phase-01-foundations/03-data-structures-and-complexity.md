@@ -2,7 +2,7 @@
 
 ## Why an FDE Needs This
 
-Big Tech FDE interviews test classic **coding & data-structure rounds** alongside system design. Beyond interviews, knowing Big-O complexity saves you in production when an $O(n^2)$ nested loop over customer records stalls a pipeline or a missing queue/cache overloads an external API.
+Big Tech FDE interviews test classic **coding & data-structure rounds** alongside system design. Beyond interviews, knowing Big-O complexity saves you in production when an `O(n^2)` nested loop over customer records stalls a pipeline or a missing queue/cache overloads an external API.
 
 ---
 
@@ -18,14 +18,14 @@ Big Tech FDE interviews test classic **coding & data-structure rounds** alongsid
 
 | Operation | `list` | `dict` / `set` | `collections.deque` |
 | :--- | :---: | :---: | :---: |
-| Index / Key lookup | $O(1)$ | $O(1)$ avg | $O(n)$ middle / $O(1)$ ends |
-| Append to end | $O(1)$ amortized | $O(1)$ avg | $O(1)$ |
-| Insert / Pop at front (`0`) | **$O(n)$** | — | **$O(1)$** |
-| Membership check (`x in c`) | **$O(n)$** | **$O(1)$ avg** | $O(n)$ |
-| Sort (`sorted()`) | $O(n \log n)$ | — | — |
+| Index / Key lookup | `O(1)` | `O(1)` avg | `O(n)` middle / `O(1)` ends |
+| Append to end | `O(1)` amortized | `O(1)` avg | `O(1)` |
+| Insert / Pop at front (`0`) | **`O(n)`** | — | **`O(1)`** |
+| Membership check (`x in c`) | **`O(n)`** | **`O(1)` avg** | `O(n)` |
+| Sort (`sorted()`) | `O(n log n)` | — | — |
 
 ::: warning Common Python Trap
-Calling `queue.pop(0)` on a Python `list` shifts every remaining element in memory ($O(n)$). Always use **`collections.deque`** (`popleft()`) for FIFO queues and BFS!
+Calling `queue.pop(0)` on a Python `list` shifts every remaining element in memory (`O(n)`). Always use **`collections.deque`** (`popleft()`) for FIFO queues and BFS!
 :::
 
 ---
