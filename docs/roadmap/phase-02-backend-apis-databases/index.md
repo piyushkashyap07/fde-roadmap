@@ -1,20 +1,20 @@
 # Phase 2 — Backend Engineering, APIs & Databases
 
-::: info Status: Coming Soon
-Full deep-dive lessons and practice exercises for Phase 2 are currently in progress. The complete syllabus checklist below shows everything this phase covers.
-:::
-
 **Goal:** Build reliable Python backend services (FastAPI + PostgreSQL + Redis + ETL pipelines) that integrate cleanly with external enterprise systems.
 
-## Planned Modules
+## Syllabus & Module Status
 
-- **2.1 HTTP & Networking Basics:** Client/server, HTTP methods (`GET/POST/PUT/PATCH/DELETE`), status codes, headers, JSON, cookies, HTTPS, DNS, ports, REST architecture.
-- **2.2 API Development with FastAPI:** Routing, path/query/body params, Pydantic models, error handling, middleware, dependency injection, Swagger, async endpoints, streaming responses, basic WebSockets.
-- **2.3 API Integration:** `requests` & `httpx`, API keys, Bearer tokens, OAuth basics, pagination, rate limits, retries + exponential backoff, timeouts, webhooks.
-- **2.4 Databases & SQL:** Tables/keys/constraints, `SELECT/JOIN/CTE/CASE`, window functions, indexes, query optimization (`EXPLAIN`), transactions & ACID, normalization.
-- **2.5 PostgreSQL:** Schema design, CRUD, `JSON`/`JSONB`, indexing, connection pooling, SQLAlchemy, Alembic migrations.
-- **2.6 Other Databases:** MongoDB document basics; Redis (caching, sessions, temporary storage, basic queues).
-- **2.7 Data Pipelines & Ingestion:** ETL, CSV/JSON/API ingestion, data cleaning & validation, batch vs. incremental ingestion, scheduling.
+| # | Module | Status | Link |
+| :---: | :--- | :--- | :--- |
+| **2.1** | **HTTP & Networking Basics** (client/server, methods, idempotency, status codes, headers, DNS, ports, HTTPS, REST) | **Live** | [Open 2.1 →](/roadmap/phase-02-backend-apis-databases/01-http-and-networking-basics) |
+| **2.2** | **API Development with FastAPI** (routing, `Path`/`Query`, Pydantic v2 validators & computed fields, CRUD, ML serving, `Depends`, middleware, async, streaming, WebSockets) | **Live** | [Open 2.2 →](/roadmap/phase-02-backend-apis-databases/02-api-development-with-fastapi) |
+| **2.3** | **API Integration** (`requests` & `httpx`, API keys, Bearer tokens, OAuth basics, pagination, rate limits, retries + exponential backoff, timeouts, webhooks) | Coming Soon | — |
+| **2.4** | **Databases & SQL** (tables/keys/constraints, `SELECT/JOIN/CTE/CASE`, window functions, indexes, `EXPLAIN`, ACID transactions, normalization) | Coming Soon | — |
+| **2.5** | **PostgreSQL** (schema design, CRUD, `JSON`/`JSONB`, indexing, connection pooling, SQLAlchemy, Alembic migrations) | Coming Soon | — |
+| **2.6** | **Other Databases** (MongoDB document basics; Redis caching, sessions, TTLs, basic queues) | Coming Soon | — |
+| **2.7** | **Data Pipelines & Ingestion** (ETL, CSV/JSON/API ingestion, data cleaning & validation, batch vs. incremental ingestion, scheduling) | Coming Soon | — |
+
+---
 
 ## Phase 2 Checkpoint Project
 

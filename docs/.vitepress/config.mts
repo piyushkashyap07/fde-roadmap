@@ -78,11 +78,19 @@ export default withMermaid(
           },
           {
             text: 'Phase 2 — Backend & Databases',
-            collapsed: true,
+            collapsed: false,
             items: [
               {
                 text: 'Overview & Syllabus',
                 link: '/roadmap/phase-02-backend-apis-databases/',
+              },
+              {
+                text: '2.1 HTTP & Networking Basics',
+                link: '/roadmap/phase-02-backend-apis-databases/01-http-and-networking-basics',
+              },
+              {
+                text: '2.2 API Development with FastAPI',
+                link: '/roadmap/phase-02-backend-apis-databases/02-api-development-with-fastapi',
               },
             ],
           },
