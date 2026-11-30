@@ -171,9 +171,45 @@ export default withMermaid(
           },
           {
             text: 'Phase 4 — RAG Systems',
-            collapsed: true,
+            collapsed: false,
             items: [
               { text: 'Overview & Syllabus', link: '/roadmap/phase-04-rag/' },
+              {
+                text: '4.1 RAG Fundamentals',
+                link: '/roadmap/phase-04-rag/01-rag-fundamentals',
+              },
+              {
+                text: '4.2 Document Processing',
+                link: '/roadmap/phase-04-rag/02-document-processing',
+              },
+              {
+                text: '4.3 Chunking Strategies',
+                link: '/roadmap/phase-04-rag/03-chunking',
+              },
+              {
+                text: '4.4 Embeddings',
+                link: '/roadmap/phase-04-rag/04-embeddings',
+              },
+              {
+                text: '4.5 Vector DBs (pgvector & Qdrant)',
+                link: '/roadmap/phase-04-rag/05-vector-databases',
+              },
+              {
+                text: '4.6 Retrieval & Reranking',
+                link: '/roadmap/phase-04-rag/06-retrieval-techniques',
+              },
+              {
+                text: '4.7 RAG Pipelines & Citations',
+                link: '/roadmap/phase-04-rag/07-rag-pipelines',
+              },
+              {
+                text: '4.8 Advanced RAG',
+                link: '/roadmap/phase-04-rag/08-advanced-rag',
+              },
+              {
+                text: '4.9 RAG Evaluation (RAGAS)',
+                link: '/roadmap/phase-04-rag/09-rag-evaluation',
+              },
             ],
           },
           {
