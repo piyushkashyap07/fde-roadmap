@@ -18,9 +18,6 @@ hero:
     - theme: alt
       text: Projects
       link: /projects/
-    - theme: alt
-      text: Buy Me a Coffee
-      link: https://buymeacoffee.com/piyushkashv
 
 features:
   - title: "11 Sequenced Phases"

@@ -47,3 +47,7 @@ Weak answers frame it as an ego battle (*"I knew they were wrong"*). Strong answ
 
 **Congratulations — You've Reached the End of the 11-Phase FDE Curriculum!**
 Jump into **[DSA Practice (150 Problems) →](/dsa/)** or review **[CS Core, LLD & HLD System Design →](/system-design/)**.
+
+::: tip Support This Open-Source Curriculum
+This roadmap is 100% open source under the MIT License. If it helped you prepare for FDE interviews or ship real systems, you can [support the project on Buy Me a Coffee](https://buymeacoffee.com/piyushkashv) or star the repository on [GitHub](https://github.com/piyushkashyap07/fde-roadmap).
+:::

@@ -9,17 +9,28 @@ Treat each phase as a build milestone—don't move forward just because you watc
 ## Visual Learning Path
 
 ```mermaid
-flowchart LR
-    P1["Phase 1\nPython, OOP & DSA"] --> P2["Phase 2\nAPIs & Databases"]
-    P2 --> P3["Phase 3\nClassical ML & LLMs"]
-    P3 --> P4["Phase 4\nRAG Systems"]
-    P4 --> P5["Phase 5\nMultimodal & Graphs"]
-    P5 --> P6["Phase 6\nAI Agents"]
-    P6 --> P7["Phase 7\nMCP & Integrations"]
-    P7 --> P8["Phase 8\nAI Security & IAM"]
-    P8 --> P9["Phase 9\nAzure/Cloud & LLMOps"]
-    P9 --> P10["Phase 10\nFDE Consulting & ROI"]
-    P10 --> P11["Phase 11\nPortfolio & Interviews"]
+flowchart TD
+    subgraph S1["Stage 1 — Software & AI Foundations"]
+        direction LR
+        P1["Phase 1\nPython, OOP & DSA"] --> P2["Phase 2\nFastAPI & Databases"] --> P3["Phase 3\nClassical ML & LLMs"]
+    end
+
+    subgraph S2["Stage 2 — Applied AI Systems"]
+        direction LR
+        P4["Phase 4\nRAG & Evals"] --> P5["Phase 5\nMultimodal & Graphs"] --> P6["Phase 6\nLangGraph & Agents"]
+    end
+
+    subgraph S3["Stage 3 — Enterprise Integrations & Cloud"]
+        direction LR
+        P7["Phase 7\nMCP & Enterprise Tools"] --> P8["Phase 8\nSecurity, IAM & ACLs"] --> P9["Phase 9\nAzure/Cloud & LLMOps"]
+    end
+
+    subgraph S4["Stage 4 — Delivery & Career"]
+        direction LR
+        P10["Phase 10\nFDE Consulting & ROI"] --> P11["Phase 11\nPortfolio & Interviews"]
+    end
+
+    S1 --> S2 --> S3 --> S4
 ```
 
 ---

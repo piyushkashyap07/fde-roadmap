@@ -21,7 +21,6 @@ export default withMermaid(
         { text: 'DSA Practice', link: '/dsa/', activeMatch: '/dsa/' },
         { text: 'System Design & CS', link: '/system-design/', activeMatch: '/system-design/' },
         { text: 'Projects', link: '/projects/', activeMatch: '/projects/' },
-        { text: 'Buy Me a Coffee', link: 'https://buymeacoffee.com/piyushkashv' },
       ],
 
       search: {

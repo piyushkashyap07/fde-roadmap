@@ -18,13 +18,18 @@ Manual `docker build` + `ssh` deploys from a developer's laptop inevitably ship 
 ## 1. Production CI/CD Flow
 
 ```mermaid
-flowchart LR
-    PR["Pull Request"] --> CI["CI Job\nruff check -> pytest"]
-    CI -- "Pass + Review" --> Merge["Merge to main"]
-    Merge --> Build["Build Docker Image\nTag :$GITHUB_SHA"]
-    Build --> Push["Push to ACR / ECR (via OIDC)"]
-    Push --> Migrate["Run alembic upgrade head"]
-    Migrate --> Deploy["Zero-Downtime Revision Rollout\n(/health Check Passed)"]
+flowchart TD
+    subgraph CI["Continuous Integration"]
+        direction LR
+        PR["Pull Request"] --> Checks["ruff check -> pytest"] --> Merge["Merge to main"]
+    end
+
+    subgraph CD["Continuous Deployment"]
+        direction LR
+        Build["Build :$GITHUB_SHA"] --> Push["Push ACR/ECR (OIDC)"] --> Mig["alembic upgrade head"] --> Roll["Zero-Downtime Rollout"]
+    end
+
+    CI --> CD
 ```
 
 ---
