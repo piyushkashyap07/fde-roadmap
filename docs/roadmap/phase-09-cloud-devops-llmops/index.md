@@ -1,9 +1,5 @@
 # Phase 9 — Cloud, DevOps & Production Engineering
 
-::: info Status: Coming Soon
-Detailed hands-on Azure deployment guides, Terraform templates, and Langfuse LLMOps labs are coming soon.
-:::
-
 **Goal:** Containerize, deploy, monitor, and operate reliable AI applications in enterprise cloud environments.
 
 ::: tip Cloud Strategy: Azure First, Multi-Cloud Ready
@@ -24,15 +20,18 @@ Most enterprise FDE clients run heavily on **Microsoft Azure**. We teach every p
 
 ---
 
-## Planned Modules
+## Syllabus & Module Status
 
-- **9.1 Docker:** Containers, Dockerfiles, Compose, volumes, networks, image optimization.
-- **9.2–9.3 Cloud Fundamentals & Deployment:** Compute, storage, networking (VNet/VPC), HTTPS, domains, secrets, deploying FastAPI + Postgres + containers (**Azure first**, plus AWS & GCP).
-- **9.4 CI/CD:** GitHub Actions, automated `pytest` + Ruff linting, build/deploy pipelines, rollbacks.
-- **9.5 Infrastructure as Code:** Terraform fundamentals, variables, modules, remote state.
-- **9.6 Kubernetes Basics:** Pods, Deployments, Services, ConfigMaps, Secrets, scaling.
-- **9.7–9.8 Production Reliability & Observability:** Load testing, latency, OpenTelemetry (logs, metrics, traces), alerts.
-- **9.9–9.12 AI Observability, LLMOps & Serving:** Langfuse, LangSmith, prompt versioning, eval pipelines, semantic caching, LiteLLM gateways, vLLM & Ollama.
+| # | Module | Status | Link |
+| :---: | :--- | :--- | :--- |
+| **9.1** | **Docker & Containers** (layer-cached FastAPI `Dockerfile`, non-root user, `.dockerignore`, Compose) | **Live** | [Open 9.1 →](/roadmap/phase-09-cloud-devops-llmops/01-docker-and-containers) |
+| **9.2** | **Cloud Architecture & Deployment** (**Azure Container Apps**, VNet/Private Link, Key Vault + EC2/Cloud Run) | **Live** | [Open 9.2 →](/roadmap/phase-09-cloud-devops-llmops/02-cloud-deployment-azure-aws-gcp) |
+| **9.3** | **CI/CD Pipelines (GitHub Actions)** (Ruff, `pytest`, immutable SHA builds, OIDC, safe migrations) | **Live** | [Open 9.3 →](/roadmap/phase-09-cloud-devops-llmops/03-cicd-and-github-actions) |
+| **9.4** | **Infrastructure as Code (Terraform)** (remote Azure Blob state locking, `plan` checks, `prevent_destroy`) | **Live** | [Open 9.4 →](/roadmap/phase-09-cloud-devops-llmops/04-terraform-iac) |
+| **9.5** | **Kubernetes Essentials** (Pods, Deployments, `readinessProbe` vs. `livenessProbe`, `OOMKilled`, `kubectl`) | **Live** | [Open 9.5 →](/roadmap/phase-09-cloud-devops-llmops/05-kubernetes-basics) |
+| **9.6** | **Observability & Load Testing** (**OpenTelemetry** spans, `p95`/`p99`, structured logs, `Locust`) | **Live** | [Open 9.6 →](/roadmap/phase-09-cloud-devops-llmops/06-observability-and-reliability) |
+| **9.7** | **LLMOps & AI Observability (Langfuse)** (trace spans, token/cost attribution, dataset promotion) | **Live** | [Open 9.7 →](/roadmap/phase-09-cloud-devops-llmops/07-llmops-and-langfuse) |
+| **9.8** | **Model Gateways & Self-Hosting** (**`LiteLLM`** routing/failover, **`vLLM`** PagedAttention, `Ollama`) | **Live** | [Open 9.8 →](/roadmap/phase-09-cloud-devops-llmops/08-model-gateways-and-self-hosting) |
 
 ## Phase 9 Checkpoint Project
 

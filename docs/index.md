@@ -55,6 +55,6 @@ Most learning resources leave a gap between **passing coding interviews** and **
 | **6** | AI Agents & Agentic Workflows | **All 9 Live** | [Open Phase 6](/roadmap/phase-06-ai-agents/) |
 | **7** | MCP & Enterprise Integrations | **All 5 Live** | [Open Phase 7](/roadmap/phase-07-mcp-and-enterprise-integrations/) |
 | **8** | Security, Identity & Enterprise AI Governance | **All 8 Live** | [Open Phase 8](/roadmap/phase-08-security-identity-governance/) |
-| **9** | Cloud, DevOps & Production Engineering | Coming Soon | [Open Phase 9](/roadmap/phase-09-cloud-devops-llmops/) |
+| **9** | Cloud, DevOps & Production Engineering | **All 8 Live** | [Open Phase 9](/roadmap/phase-09-cloud-devops-llmops/) |
 | **10** | FDE Business, Consulting & Customer Engineering | Coming Soon | [Open Phase 10](/roadmap/phase-10-fde-consulting-and-delivery/) |
 | **11** | Portfolio & Job Preparation | Coming Soon | [Open Phase 11](/roadmap/phase-11-portfolio-and-interviews/) |

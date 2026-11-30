@@ -36,7 +36,7 @@ flowchart LR
 | **[Phase 6](/roadmap/phase-06-ai-agents/)** | AI Agents & Agentic Workflows | Tool Calling, LangGraph, HITL | **All 9 Live** |
 | **[Phase 7](/roadmap/phase-07-mcp-and-enterprise-integrations/)** | MCP & Enterprise Integrations | MCP Servers/Clients, Slack, Jira, CRM | **All 5 Live** |
 | **[Phase 8](/roadmap/phase-08-security-identity-governance/)** | Security, Identity & Enterprise AI Governance | OAuth2/OIDC, RBAC, RAG ACLs, Guardrails | **All 8 Live** |
-| **[Phase 9](/roadmap/phase-09-cloud-devops-llmops/)** | Cloud, DevOps & Production Engineering | Docker, **Azure** (+ AWS/GCP), Terraform, LLMOps | Coming Soon |
+| **[Phase 9](/roadmap/phase-09-cloud-devops-llmops/)** | Cloud, DevOps & Production Engineering | Docker, **Azure** (+ AWS/GCP), Terraform, LLMOps | **All 8 Live** |
 | **[Phase 10](/roadmap/phase-10-fde-consulting-and-delivery/)** | FDE Business, Consulting & Customer Engineering | Discovery, BRD/SDD/TDD/SOW, POCs, ROI | Coming Soon |
 | **[Phase 11](/roadmap/phase-11-portfolio-and-interviews/)** | Portfolio & Job Preparation | 3 Capstones, System Design, FDE Loops | Coming Soon |
 

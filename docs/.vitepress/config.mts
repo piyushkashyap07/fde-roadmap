@@ -374,11 +374,43 @@ export default withMermaid(
           },
           {
             text: 'Phase 9 — Cloud & LLMOps',
-            collapsed: true,
+            collapsed: false,
             items: [
               {
                 text: 'Overview & Cloud Mapping',
                 link: '/roadmap/phase-09-cloud-devops-llmops/',
+              },
+              {
+                text: '9.1 Docker & Containers',
+                link: '/roadmap/phase-09-cloud-devops-llmops/01-docker-and-containers',
+              },
+              {
+                text: '9.2 Cloud Deployment (Azure/AWS/GCP)',
+                link: '/roadmap/phase-09-cloud-devops-llmops/02-cloud-deployment-azure-aws-gcp',
+              },
+              {
+                text: '9.3 CI/CD & GitHub Actions',
+                link: '/roadmap/phase-09-cloud-devops-llmops/03-cicd-and-github-actions',
+              },
+              {
+                text: '9.4 Terraform IaC',
+                link: '/roadmap/phase-09-cloud-devops-llmops/04-terraform-iac',
+              },
+              {
+                text: '9.5 Kubernetes Essentials',
+                link: '/roadmap/phase-09-cloud-devops-llmops/05-kubernetes-basics',
+              },
+              {
+                text: '9.6 Observability & Load Testing',
+                link: '/roadmap/phase-09-cloud-devops-llmops/06-observability-and-reliability',
+              },
+              {
+                text: '9.7 LLMOps & Langfuse',
+                link: '/roadmap/phase-09-cloud-devops-llmops/07-llmops-and-langfuse',
+              },
+              {
+                text: '9.8 LiteLLM, vLLM & Ollama',
+                link: '/roadmap/phase-09-cloud-devops-llmops/08-model-gateways-and-self-hosting',
               },
             ],
           },
