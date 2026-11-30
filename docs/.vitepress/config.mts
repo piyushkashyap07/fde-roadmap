@@ -256,11 +256,47 @@ export default withMermaid(
           },
           {
             text: 'Phase 6 — AI Agents',
-            collapsed: true,
+            collapsed: false,
             items: [
               {
                 text: 'Overview & Syllabus',
                 link: '/roadmap/phase-06-ai-agents/',
+              },
+              {
+                text: '6.1 Agent Fundamentals',
+                link: '/roadmap/phase-06-ai-agents/01-agent-fundamentals',
+              },
+              {
+                text: '6.2 Tool Calling',
+                link: '/roadmap/phase-06-ai-agents/02-tool-calling',
+              },
+              {
+                text: '6.3 Agent Design Patterns',
+                link: '/roadmap/phase-06-ai-agents/03-agent-design-patterns',
+              },
+              {
+                text: '6.4 LangGraph',
+                link: '/roadmap/phase-06-ai-agents/04-langgraph',
+              },
+              {
+                text: '6.5 Agent Memory',
+                link: '/roadmap/phase-06-ai-agents/05-agent-memory',
+              },
+              {
+                text: '6.6 Multi-Agent Systems',
+                link: '/roadmap/phase-06-ai-agents/06-multi-agent-systems',
+              },
+              {
+                text: '6.7 Agent Frameworks',
+                link: '/roadmap/phase-06-ai-agents/07-agent-frameworks',
+              },
+              {
+                text: '6.8 Human-in-the-Loop (HITL)',
+                link: '/roadmap/phase-06-ai-agents/08-human-in-the-loop',
+              },
+              {
+                text: '6.9 Agent Reliability & Eval',
+                link: '/roadmap/phase-06-ai-agents/09-agent-reliability',
               },
             ],
           },
