@@ -5,7 +5,6 @@ titleTemplate: false
 description: "Open-source 11-phase Forward Deployed Engineer curriculum covering Python, FastAPI, PostgreSQL, RAG, LangGraph, MCP, security, Azure cloud, 150 DSA guides & system design."
 
 hero:
-  name: "FDE Roadmap"
   text: "Become a Forward Deployed Engineer."
   tagline: "A structured curriculum covering Python, backend systems, applied AI, enterprise security, cloud deployment, and client delivery — plus 150 DSA problems and system design."
   actions:
