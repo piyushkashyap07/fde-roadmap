@@ -64,6 +64,13 @@ export default withMermaid(
     head: [
       ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
       ['meta', { name: 'theme-color', content: '#1d4ed8' }],
+      [
+        'meta',
+        {
+          name: 'google-site-verification',
+          content: 'pNfOiXAlOPlprWVh_E1OQAC3mIopDXgFEj8E2YnaYew',
+        },
+      ],
     ],
 
     transformPageData(pageData) {
