@@ -5,6 +5,17 @@ import { withMermaid } from 'vitepress-plugin-mermaid'
 
 const HOSTNAME = 'https://fde-sandy.vercel.app'
 const DOCS_ROOT = path.resolve(process.cwd(), 'docs')
+const AUTHOR_PERSON = {
+  '@type': 'Person',
+  name: 'Piyush Kashyap',
+  url: `${HOSTNAME}/about`,
+  sameAs: [
+    'https://github.com/piyushkashyap07',
+    'https://www.linkedin.com/in/piyush-kashyap-701062209/',
+    'https://medium.com/@piyushkashyap045',
+    'https://www.instagram.com/genaixpiyush',
+  ],
+}
 
 function deriveMetaDescription(relativePath: string): string {
   try {
@@ -120,6 +131,7 @@ export default withMermaid(
               url: `${HOSTNAME}/`,
               description: pageDesc,
               inLanguage: 'en-US',
+              author: AUTHOR_PERSON,
             },
             {
               '@context': 'https://schema.org',
@@ -130,6 +142,7 @@ export default withMermaid(
               inLanguage: 'en-US',
               isAccessibleForFree: true,
               license: 'https://opensource.org/licenses/MIT',
+              provider: AUTHOR_PERSON,
             },
           ]),
         ])
@@ -165,6 +178,7 @@ export default withMermaid(
               url,
               inLanguage: 'en-US',
               isAccessibleForFree: true,
+              author: AUTHOR_PERSON,
               isPartOf: {
                 '@type': 'WebSite',
                 name: 'FDE Roadmap',
@@ -211,6 +225,22 @@ export default withMermaid(
         {
           icon: 'github',
           link: 'https://github.com/piyushkashyap07/fde-roadmap',
+          ariaLabel: 'GitHub Repository',
+        },
+        {
+          icon: 'linkedin',
+          link: 'https://www.linkedin.com/in/piyush-kashyap-701062209/',
+          ariaLabel: 'LinkedIn Profile',
+        },
+        {
+          icon: 'medium',
+          link: 'https://medium.com/@piyushkashyap045',
+          ariaLabel: 'Medium Articles',
+        },
+        {
+          icon: 'instagram',
+          link: 'https://www.instagram.com/genaixpiyush',
+          ariaLabel: 'Instagram (@genaixpiyush)',
         },
       ],
 

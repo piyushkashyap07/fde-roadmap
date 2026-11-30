@@ -13,9 +13,10 @@ While many resources treat LeetCode, backend engineering, applied AI, cloud secu
 
 ## Maintainer & Authorship
 
-FDE Roadmap is created and maintained by **Piyush Kashyap** ([GitHub @piyushkashyap07](https://github.com/piyushkashyap07)).
+FDE Roadmap is created and maintained by **Piyush Kashyap**.
 
-- **Open Source:** The complete curriculum source lives in [piyushkashyap07/fde-roadmap](https://github.com/piyushkashyap07/fde-roadmap) under the [MIT License](https://github.com/piyushkashyap07/fde-roadmap/blob/main/LICENSE).
+- **Follow & Connect:** [LinkedIn](https://www.linkedin.com/in/piyush-kashyap-701062209/) · [Medium (`@piyushkashyap045`)](https://medium.com/@piyushkashyap045) · [Instagram (`@genaixpiyush`)](https://www.instagram.com/genaixpiyush) · [GitHub (`@piyushkashyap07`)](https://github.com/piyushkashyap07)
+- **Open Source:** Released under the [MIT License](https://github.com/piyushkashyap07/fde-roadmap/blob/main/LICENSE) in [piyushkashyap07/fde-roadmap](https://github.com/piyushkashyap07/fde-roadmap).
 - **No Paywall, No Tracking:** Every phase, DSA solution, and system design guide is freely readable with zero login gates, ads, or third-party tracking scripts.
 
 ---

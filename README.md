@@ -74,3 +74,5 @@ npm run docs:preview
 Contributions are welcome under the [MIT License](./LICENSE) — especially bug fixes, outdated SDK updates, edge cases, and AWS/GCP mapping improvements via [GitHub Issues](https://github.com/piyushkashyap07/fde-roadmap/issues) or Pull Requests.
 
 If this roadmap helped you learn or prepare for an interview, you can support the work here: [Buy Me a Coffee](https://buymeacoffee.com/piyushkashv).
+
+**Follow updates:** [LinkedIn](https://www.linkedin.com/in/piyush-kashyap-701062209/) · [Medium](https://medium.com/@piyushkashyap045) · [Instagram (`@genaixpiyush`)](https://www.instagram.com/genaixpiyush)
