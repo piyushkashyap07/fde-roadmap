@@ -1,3 +1,8 @@
+---
+title: FDE Capstone Projects
+description: Upcoming production-style Forward Deployed Engineer capstone codebases featuring FastAPI, RAG ACLs, MCP integrations, evaluations, and cloud deployment.
+---
+
 # Capstone Projects
 
 ::: info Status: Coming Soon

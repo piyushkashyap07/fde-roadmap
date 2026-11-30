@@ -1,3 +1,8 @@
+---
+title: Complete 11-Phase FDE Learning Roadmap
+description: Complete 11-phase Forward Deployed Engineer learning path from Python, FastAPI, SQL, and ML to RAG, LangGraph agents, MCP, AI security, Azure cloud, and client delivery.
+---
+
 # Complete 11-Phase FDE Learning Roadmap
 
 **Goal:** Become a production-ready **Forward Deployed Engineer (FDE)** by mastering software engineering, applied ML/AI, enterprise security, cloud operations, and customer consulting **in the right order**.

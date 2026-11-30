@@ -1,13 +1,180 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import { defineConfig } from 'vitepress'
 import { withMermaid } from 'vitepress-plugin-mermaid'
+
+const HOSTNAME = 'https://fde-sandy.vercel.app'
+const DOCS_ROOT = path.resolve(process.cwd(), 'docs')
+
+function deriveMetaDescription(relativePath: string): string {
+  try {
+    const raw = fs.readFileSync(path.join(DOCS_ROOT, relativePath), 'utf8')
+    const stripped = raw
+      .replace(/^---[\s\S]*?---\r?\n/, '')
+      .replace(/```[\s\S]*?```/g, ' ')
+      .replace(/^#+\s.*$/gm, ' ')
+      .replace(/^:::.*$/gm, ' ')
+      .replace(/^\|.*$/gm, ' ')
+      .replace(/^---+$/gm, ' ')
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/[*_`>#]/g, '')
+
+    const rawLines = stripped
+      .split(/\r?\n/)
+      .map((line) => line.replace(/\s+/g, ' ').trim())
+      .filter((line) => line.length >= 45 && !line.startsWith('Next:') && !line.startsWith('Back:'))
+
+    const proseLines = rawLines.filter((line) => !/^([-*]|\d+\.)\s/.test(line))
+    const candidate = proseLines[0] || rawLines[0] || ''
+    if (!candidate) return ''
+    if (candidate.length <= 155) return candidate
+    return candidate.slice(0, 152).replace(/\s+\S*$/, '') + '...'
+  } catch {
+    return ''
+  }
+}
+
+function buildCanonicalUrl(relativePath: string): string {
+  if (relativePath === 'index.md') return `${HOSTNAME}/`
+  const clean = relativePath.replace(/index\.md$/, '').replace(/\.md$/, '')
+  return `${HOSTNAME}/${clean}`
+}
+
+function formatSegmentLabel(segment: string): string {
+  return segment
+    .replace(/^\d+-/, '')
+    .split('-')
+    .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : ''))
+    .join(' ')
+}
 
 export default withMermaid(
   defineConfig({
     title: 'FDE Roadmap',
     description:
-      'Open-source Forward Deployed Engineer (FDE) learning roadmap: Python, DSA, FastAPI, Classical ML, LLMs, RAG, Agents, MCP, AI Security, Azure/Cloud & Client Consulting.',
+      'Open-source 11-phase Forward Deployed Engineer curriculum: Python, FastAPI, PostgreSQL, RAG, LangGraph agents, MCP, security, Azure cloud, 150 DSA guides & system design.',
     cleanUrls: true,
     lastUpdated: true,
+
+    sitemap: {
+      hostname: HOSTNAME,
+    },
+
+    head: [
+      ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+      ['meta', { name: 'theme-color', content: '#1d4ed8' }],
+    ],
+
+    transformPageData(pageData) {
+      if (pageData.relativePath === '404.md') return
+      if (!pageData.frontmatter.description) {
+        const autoDesc = deriveMetaDescription(pageData.relativePath)
+        if (autoDesc) {
+          pageData.description = autoDesc
+        }
+      }
+    },
+
+    transformHead({ pageData, title, description }) {
+      if (pageData.relativePath === '404.md') return []
+
+      const url = buildCanonicalUrl(pageData.relativePath)
+      const isHome = pageData.relativePath === 'index.md'
+      const pageDesc =
+        (pageData.frontmatter.description as string | undefined) ||
+        pageData.description ||
+        description
+      const ogImage = `${HOSTNAME}/og-cover.png`
+
+      const headTags: any[] = [
+        ['link', { rel: 'canonical', href: url }],
+        ['meta', { property: 'og:type', content: isHome ? 'website' : 'article' }],
+        ['meta', { property: 'og:site_name', content: 'FDE Roadmap' }],
+        ['meta', { property: 'og:title', content: title }],
+        ['meta', { property: 'og:description', content: pageDesc }],
+        ['meta', { property: 'og:url', content: url }],
+        ['meta', { property: 'og:image', content: ogImage }],
+        ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+        ['meta', { name: 'twitter:title', content: title }],
+        ['meta', { name: 'twitter:description', content: pageDesc }],
+        ['meta', { name: 'twitter:image', content: ogImage }],
+      ]
+
+      if (isHome) {
+        headTags.push([
+          'script',
+          { type: 'application/ld+json' },
+          JSON.stringify([
+            {
+              '@context': 'https://schema.org',
+              '@type': 'WebSite',
+              name: 'FDE Roadmap',
+              url: `${HOSTNAME}/`,
+              description: pageDesc,
+              inLanguage: 'en-US',
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'Course',
+              name: 'Forward Deployed Engineer (FDE) Learning Roadmap',
+              description: pageDesc,
+              url: `${HOSTNAME}/roadmap/`,
+              inLanguage: 'en-US',
+              isAccessibleForFree: true,
+              license: 'https://opensource.org/licenses/MIT',
+            },
+          ]),
+        ])
+      } else {
+        const parts = pageData.relativePath
+          .replace(/index\.md$/, '')
+          .replace(/\.md$/, '')
+          .split('/')
+          .filter(Boolean)
+
+        const breadcrumbs = [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${HOSTNAME}/` },
+          ...parts.map((seg, idx) => ({
+            '@type': 'ListItem',
+            position: idx + 2,
+            name: idx === parts.length - 1 ? pageData.title || formatSegmentLabel(seg) : formatSegmentLabel(seg),
+            item:
+              idx === parts.length - 1
+                ? url
+                : `${HOSTNAME}/${parts.slice(0, idx + 1).join('/')}/`,
+          })),
+        ]
+
+        headTags.push([
+          'script',
+          { type: 'application/ld+json' },
+          JSON.stringify([
+            {
+              '@context': 'https://schema.org',
+              '@type': 'LearningResource',
+              name: pageData.title || title,
+              description: pageDesc,
+              url,
+              inLanguage: 'en-US',
+              isAccessibleForFree: true,
+              isPartOf: {
+                '@type': 'WebSite',
+                name: 'FDE Roadmap',
+                url: `${HOSTNAME}/`,
+              },
+            },
+            {
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: breadcrumbs,
+            },
+          ]),
+        ])
+      }
+
+      return headTags
+    },
 
     vite: {
       optimizeDeps: {

@@ -1,3 +1,8 @@
+---
+title: DSA 150 Question Bank in Python
+description: 150 LeetCode problems organized into 18 coding patterns with problem intuition, brute-force vs. optimal Python solutions, and Big-O complexity analysis.
+---
+
 # DSA 150 Question Bank
 
 Master all **150 LeetCode problems across 18 core interview patterns**—ordered so you can solve **2–3 problems per week** alongside Phases 1–11.

@@ -1,3 +1,8 @@
+---
+title: CS Core, LLD & HLD System Design
+description: Master Operating Systems, DBMS internals, Computer Networking, Python SOLID design patterns (LLD), and classic + enterprise AI system design (HLD) interviews.
+---
+
 # CS Core, LLD & HLD System Design
 
 **Goal:** Master the Operating Systems, DBMS internals, Computer Networking, Low-Level Design (LLD), and High-Level Distributed & AI System Design concepts tested in Big Tech FDE interviews and needed in production.

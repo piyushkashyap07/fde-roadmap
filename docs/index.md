@@ -1,5 +1,8 @@
 ---
 layout: home
+title: "FDE Roadmap — Python, Backend, RAG, Agents & System Design"
+titleTemplate: false
+description: "Open-source 11-phase Forward Deployed Engineer curriculum covering Python, FastAPI, PostgreSQL, RAG, LangGraph, MCP, security, Azure cloud, 150 DSA guides & system design."
 
 hero:
   name: "FDE Roadmap"
