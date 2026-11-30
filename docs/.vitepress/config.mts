@@ -195,6 +195,7 @@ export default withMermaid(
         { text: 'DSA Practice', link: '/dsa/', activeMatch: '/dsa/' },
         { text: 'System Design & CS', link: '/system-design/', activeMatch: '/system-design/' },
         { text: 'Projects', link: '/projects/', activeMatch: '/projects/' },
+        { text: 'About', link: '/about', activeMatch: '/about' },
       ],
 
       search: {
@@ -215,7 +216,7 @@ export default withMermaid(
 
       footer: {
         message:
-          'Released under the MIT License · <a href="https://buymeacoffee.com/piyushkashv" target="_blank" rel="noopener">Support on Buy Me a Coffee</a>',
+          '<a href="/about">About &amp; Feedback</a> · Released under the MIT License · <a href="https://buymeacoffee.com/piyushkashv" target="_blank" rel="noopener">Support on Buy Me a Coffee</a>',
         copyright: 'Built for aspiring Forward Deployed Engineers.',
       },
 
