@@ -416,21 +416,61 @@ export default withMermaid(
           },
           {
             text: 'Phase 10 — FDE Consulting',
-            collapsed: true,
+            collapsed: false,
             items: [
               {
                 text: 'Overview & Syllabus',
                 link: '/roadmap/phase-10-fde-consulting-and-delivery/',
               },
+              {
+                text: '10.1 Technical Discovery',
+                link: '/roadmap/phase-10-fde-consulting-and-delivery/01-technical-discovery',
+              },
+              {
+                text: '10.2 Problem Def. & AI Feasibility',
+                link: '/roadmap/phase-10-fde-consulting-and-delivery/02-problem-definition-and-feasibility',
+              },
+              {
+                text: '10.3 Scoping & Architecture',
+                link: '/roadmap/phase-10-fde-consulting-and-delivery/03-solution-scoping-and-architecture',
+              },
+              {
+                text: '10.4 BRD, SDD, TDD & SOW',
+                link: '/roadmap/phase-10-fde-consulting-and-delivery/04-business-and-technical-docs',
+              },
+              {
+                text: '10.5 Client Communication',
+                link: '/roadmap/phase-10-fde-consulting-and-delivery/05-client-communication',
+              },
+              {
+                text: '10.6 POCs, UAT, ROI & Delivery',
+                link: '/roadmap/phase-10-fde-consulting-and-delivery/06-pocs-uat-roi-and-delivery',
+              },
             ],
           },
           {
             text: 'Phase 11 — Portfolio & Interviews',
-            collapsed: true,
+            collapsed: false,
             items: [
               {
                 text: 'Overview & Syllabus',
                 link: '/roadmap/phase-11-portfolio-and-interviews/',
+              },
+              {
+                text: '11.1 Flagship Portfolio Blueprint',
+                link: '/roadmap/phase-11-portfolio-and-interviews/01-flagship-portfolio-blueprint',
+              },
+              {
+                text: '11.2 Coding, SQL & Debugging',
+                link: '/roadmap/phase-11-portfolio-and-interviews/02-coding-sql-and-debugging-rounds',
+              },
+              {
+                text: '11.3 AI & System Design Loops',
+                link: '/roadmap/phase-11-portfolio-and-interviews/03-ai-and-system-design-rounds',
+              },
+              {
+                text: '11.4 Client Sim & Behavioral',
+                link: '/roadmap/phase-11-portfolio-and-interviews/04-fde-client-simulation-and-behavioral',
               },
             ],
           },
