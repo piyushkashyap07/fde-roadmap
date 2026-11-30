@@ -216,7 +216,7 @@ export default withMermaid(
 
       footer: {
         message:
-          '<a href="/about">About &amp; Feedback</a> · Released under the MIT License · <a href="https://buymeacoffee.com/piyushkashv" target="_blank" rel="noopener">Support on Buy Me a Coffee</a>',
+          '<a href="/about">About</a> · <a href="https://docs.google.com/forms/d/e/1FAIpQLSfME-gOd6mwkdMUQt5IMR5j0KLE9afLFFgvI_oN7PjHTJp3JA/viewform" target="_blank" rel="noopener">Send Feedback</a> · Released under the MIT License · <a href="https://buymeacoffee.com/piyushkashv" target="_blank" rel="noopener">Support on Buy Me a Coffee</a>',
         copyright: 'Built for aspiring Forward Deployed Engineers.',
       },
 

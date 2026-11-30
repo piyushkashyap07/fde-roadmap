@@ -41,12 +41,11 @@ Every module follows four deliberate engineering constraints:
 
 ## Feedback, Bug Reports & Topic Requests
 
-Reader feedback directly shapes fixes and new sections. You can reach out in two ways:
+Reader feedback directly shapes fixes and future additions across the roadmap.
 
-- **Spotted a typo, broken link, or outdated SDK call?**
-  Open a quick issue on GitHub: **[Report an Issue on GitHub →](https://github.com/piyushkashyap07/fde-roadmap/issues)**
-- **Contribute an improvement or AWS/GCP note:**
-  Check the repository and submit a PR: **[View Repository →](https://github.com/piyushkashyap07/fde-roadmap)**
+If you spot a broken link, outdated SDK snippet, confusing explanation, or missing topic, you can leave quick anonymous feedback *(under 1 minute, no sign-in or email required)*:
+
+- **[Send Learner Feedback →](https://docs.google.com/forms/d/e/1FAIpQLSfME-gOd6mwkdMUQt5IMR5j0KLE9afLFFgvI_oN7PjHTJp3JA/viewform)**
 
 ---
 
