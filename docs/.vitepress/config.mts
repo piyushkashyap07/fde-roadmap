@@ -214,11 +214,43 @@ export default withMermaid(
           },
           {
             text: 'Phase 5 — Multimodal & KGs',
-            collapsed: true,
+            collapsed: false,
             items: [
               {
                 text: 'Overview & Syllabus',
                 link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/',
+              },
+              {
+                text: '5.1 Multimodal AI Fundamentals',
+                link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/01-multimodal-ai-fundamentals',
+              },
+              {
+                text: '5.2 Image Understanding',
+                link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/02-image-understanding',
+              },
+              {
+                text: '5.3 Document Intelligence',
+                link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/03-document-intelligence',
+              },
+              {
+                text: '5.4 Audio & Voice AI',
+                link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/04-audio',
+              },
+              {
+                text: '5.5 Video Basics',
+                link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/05-video-basics',
+              },
+              {
+                text: '5.6 Knowledge Graphs',
+                link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/06-knowledge-graphs',
+              },
+              {
+                text: '5.7 Neo4j & Cypher',
+                link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/07-neo4j',
+              },
+              {
+                text: '5.8 GraphRAG',
+                link: '/roadmap/phase-05-multimodal-and-knowledge-graphs/08-graphrag',
               },
             ],
           },

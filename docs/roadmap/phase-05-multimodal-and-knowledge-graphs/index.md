@@ -1,21 +1,21 @@
 # Phase 5 — Multimodal AI & Knowledge Graphs
 
-::: info Status: Coming Soon
-Detailed lessons on Vision-Language Models, Document Intelligence, Audio/Video, Neo4j, and GraphRAG are coming soon.
-:::
-
 **Goal:** Handle messy enterprise data beyond plain text—tables, scanned forms, charts, audio, video, and connected entity relationships.
 
-## Planned Modules
+## Syllabus & Module Status
 
-- **5.1 Multimodal AI Fundamentals:** Text, image, audio, video models, Vision-Language Models (VLMs).
-- **5.2 Image Understanding:** Image inputs to LLMs, captioning, visual QA, visual document retrieval.
-- **5.3 Document Intelligence:** OCR, scanned docs, complex tables, forms, invoices, receipts, layout-aware extraction.
-- **5.4 Audio:** Speech-to-text, text-to-speech, transcription, voice AI & summarization.
-- **5.5 Video Basics:** Frame extraction, video summarization, multimodal video retrieval.
-- **5.6 Knowledge Graphs:** Entities, relationships, nodes/edges, schema design, entity extraction & resolution.
-- **5.7 Neo4j:** Graph DB concepts, Cypher queries, traversal & modeling.
-- **5.8 GraphRAG:** Combining graph traversal with vector search for multi-hop reasoning.
+| # | Module | Status | Link |
+| :---: | :--- | :--- | :--- |
+| **5.1** | **Multimodal AI Fundamentals** (VLMs, convert-to-text vs. native visual retrieval, image tile pricing) | **Live** | [Open 5.1 →](/roadmap/phase-05-multimodal-and-knowledge-graphs/01-multimodal-ai-fundamentals) |
+| **5.2** | **Image Understanding** (`Pillow` resizing, base64/URLs, Visual QA, structured JSON extraction) | **Live** | [Open 5.2 →](/roadmap/phase-05-multimodal-and-knowledge-graphs/02-image-understanding) |
+| **5.3** | **Document Intelligence** (**Azure AI Document Intelligence** / `Docling`, scanned OCR, tables, HITL routing) | **Live** | [Open 5.3 →](/roadmap/phase-05-multimodal-and-knowledge-graphs/03-document-intelligence) |
+| **5.4** | **Audio & Voice AI** (Whisper STT + glossaries, diarization, TTS, cascaded vs. native Realtime voice) | **Live** | [Open 5.4 →](/roadmap/phase-05-multimodal-and-knowledge-graphs/04-audio) |
+| **5.5** | **Video Basics** (`ffmpeg` scene-change keyframes, time-aligned transcript windows, deep-link playback) | **Live** | [Open 5.5 →](/roadmap/phase-05-multimodal-and-knowledge-graphs/05-video-basics) |
+| **5.6** | **Knowledge Graphs** (nodes/edges, strict ontologies, Pydantic triple extraction, entity resolution) | **Live** | [Open 5.6 →](/roadmap/phase-05-multimodal-and-knowledge-graphs/06-knowledge-graphs) |
+| **5.7** | **Neo4j & Cypher** (property graphs, `MERGE` vs. `CREATE`, constraints, bounded hops, injection prevention) | **Live** | [Open 5.7 →](/roadmap/phase-05-multimodal-and-knowledge-graphs/07-neo4j) |
+| **5.8** | **GraphRAG** (hybrid vector + graph expansion, community summaries, multi-hop ACL enforcement) | **Live** | [Open 5.8 →](/roadmap/phase-05-multimodal-and-knowledge-graphs/08-graphrag) |
+
+---
 
 ## Phase 5 Checkpoint Project
 
