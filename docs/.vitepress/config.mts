@@ -332,11 +332,43 @@ export default withMermaid(
           },
           {
             text: 'Phase 8 — Security & Governance',
-            collapsed: true,
+            collapsed: false,
             items: [
               {
                 text: 'Overview & Syllabus',
                 link: '/roadmap/phase-08-security-identity-governance/',
+              },
+              {
+                text: '8.1 Security Fundamentals',
+                link: '/roadmap/phase-08-security-identity-governance/01-security-fundamentals',
+              },
+              {
+                text: '8.2 IAM, OIDC & Entra ID',
+                link: '/roadmap/phase-08-security-identity-governance/02-identity-and-access-management',
+              },
+              {
+                text: '8.3 AI Security & Threat Modeling',
+                link: '/roadmap/phase-08-security-identity-governance/03-ai-security',
+              },
+              {
+                text: '8.4 AI Data Security & PII',
+                link: '/roadmap/phase-08-security-identity-governance/04-ai-data-security',
+              },
+              {
+                text: '8.5 RAG Security & ACLs',
+                link: '/roadmap/phase-08-security-identity-governance/05-rag-security',
+              },
+              {
+                text: '8.6 Agent Security & Sandboxing',
+                link: '/roadmap/phase-08-security-identity-governance/06-agent-security',
+              },
+              {
+                text: '8.7 Guardrails & Safety',
+                link: '/roadmap/phase-08-security-identity-governance/07-guardrails',
+              },
+              {
+                text: '8.8 Enterprise Governance',
+                link: '/roadmap/phase-08-security-identity-governance/08-enterprise-governance',
               },
             ],
           },
