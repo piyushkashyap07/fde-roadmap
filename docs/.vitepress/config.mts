@@ -32,12 +32,6 @@ export default withMermaid(
         label: 'On this page',
       },
 
-      editLink: {
-        pattern:
-          'https://github.com/piyushkashyap07/fde-roadmap/edit/main/docs/:path',
-        text: 'Edit this page on GitHub',
-      },
-
       socialLinks: [
         {
           icon: 'github',
