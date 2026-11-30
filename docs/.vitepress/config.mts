@@ -302,11 +302,31 @@ export default withMermaid(
           },
           {
             text: 'Phase 7 — MCP & Integrations',
-            collapsed: true,
+            collapsed: false,
             items: [
               {
                 text: 'Overview & Syllabus',
                 link: '/roadmap/phase-07-mcp-and-enterprise-integrations/',
+              },
+              {
+                text: '7.1 MCP Architecture',
+                link: '/roadmap/phase-07-mcp-and-enterprise-integrations/01-mcp-architecture',
+              },
+              {
+                text: '7.2 Building MCP Servers',
+                link: '/roadmap/phase-07-mcp-and-enterprise-integrations/02-building-mcp-servers',
+              },
+              {
+                text: '7.3 MCP Clients & Wiring',
+                link: '/roadmap/phase-07-mcp-and-enterprise-integrations/03-mcp-clients',
+              },
+              {
+                text: '7.4 Enterprise Integrations',
+                link: '/roadmap/phase-07-mcp-and-enterprise-integrations/04-enterprise-integrations',
+              },
+              {
+                text: '7.5 Integration Engineering',
+                link: '/roadmap/phase-07-mcp-and-enterprise-integrations/05-integration-engineering',
               },
             ],
           },

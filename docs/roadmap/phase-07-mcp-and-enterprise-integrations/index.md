@@ -1,22 +1,18 @@
 # Phase 7 — MCP & Enterprise Integrations
 
-::: info Status: Coming Soon
-Detailed MCP Python SDK guides and enterprise integration playbooks are coming soon.
-:::
-
 **Goal:** Connect AI systems reliably to the tools and legacy systems companies already run in production.
 
-## Planned Modules
+## Syllabus & Module Status
 
-- **7.1 Model Context Protocol (MCP):** Architecture, clients, servers, tools, resources, prompts.
-- **7.2 Building MCP Servers:** Exposing Python tools, schemas, validation, error handling, authentication & secure tool design.
-- **7.3 MCP Clients:** Connecting agents to MCP servers, tool discovery, debugging.
-- **7.4 Enterprise Integrations:**
-  - *Communication:* Slack, Microsoft Teams, Email
-  - *Project Management:* Jira, Linear
-  - *CRM & Business Systems:* Salesforce basics, ERP/SAP concepts, legacy internal APIs
-  - *Data Systems:* PostgreSQL, REST APIs, filesystems, cloud blob storage
-- **7.5 Integration Engineering:** API & data mapping, OAuth, webhooks, event-driven architecture, sync vs. async, retries, rate limits, integration testing.
+| # | Module | Status | Link |
+| :---: | :--- | :--- | :--- |
+| **7.1** | **Model Context Protocol (MCP) Architecture** (Host/Client/Server, `stdio` vs. `Streamable HTTP`, Tools/Resources/Prompts) | **Live** | [Open 7.1 →](/roadmap/phase-07-mcp-and-enterprise-integrations/01-mcp-architecture) |
+| **7.2** | **Building MCP Servers in Python** (`FastMCP`, Pydantic input guards, path traversal prevention, `stderr` logging, JWT auth) | **Live** | [Open 7.2 →](/roadmap/phase-07-mcp-and-enterprise-integrations/02-building-mcp-servers) |
+| **7.3** | **MCP Clients & Agent Wiring** (`ClientSession`, dynamic discovery, RBAC tool filtering, tool-poisoning defense, MCP Inspector) | **Live** | [Open 7.3 →](/roadmap/phase-07-mcp-and-enterprise-integrations/03-mcp-clients) |
+| **7.4** | **Enterprise Integrations Playbook** (Slack, MS Teams, Jira/Linear, Salesforce, SAP/ERP adapters, Azure Blob SAS URLs) | **Live** | [Open 7.4 →](/roadmap/phase-07-mcp-and-enterprise-integrations/04-enterprise-integrations) |
+| **7.5** | **Integration Engineering** (webhook + reconciliation sweeps, Transactional Outbox, DLQs, `respx` contract tests) | **Live** | [Open 7.5 →](/roadmap/phase-07-mcp-and-enterprise-integrations/05-integration-engineering) |
+
+---
 
 ## Phase 7 Checkpoint Project
 
