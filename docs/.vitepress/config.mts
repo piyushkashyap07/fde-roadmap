@@ -227,21 +227,6 @@ export default withMermaid(
           link: 'https://github.com/piyushkashyap07/fde-roadmap',
           ariaLabel: 'GitHub Repository',
         },
-        {
-          icon: 'linkedin',
-          link: 'https://www.linkedin.com/in/piyush-kashyap-701062209/',
-          ariaLabel: 'LinkedIn Profile',
-        },
-        {
-          icon: 'medium',
-          link: 'https://medium.com/@piyushkashyap045',
-          ariaLabel: 'Medium Articles',
-        },
-        {
-          icon: 'instagram',
-          link: 'https://www.instagram.com/genaixpiyush',
-          ariaLabel: 'Instagram (@genaixpiyush)',
-        },
       ],
 
       footer: {
