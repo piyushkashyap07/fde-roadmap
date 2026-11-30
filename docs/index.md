@@ -2,9 +2,9 @@
 layout: home
 
 hero:
-  name: "FDE Learning Roadmap"
-  text: "From Python & DSA to Production AI Engineering."
-  tagline: "An open-source 11-phase curriculum for students and backend developers targeting Big Tech Forward Deployed Engineer roles — structured from Python & DSA to production AI and client delivery."
+  name: "FDE Roadmap"
+  text: "Become a Forward Deployed Engineer."
+  tagline: "A structured curriculum covering Python, backend systems, applied AI, enterprise security, cloud deployment, and client delivery — plus 150 DSA problems and system design."
   actions:
     - theme: brand
       text: Start the Roadmap →
@@ -20,23 +20,23 @@ hero:
       link: /projects/
 
 features:
-  - title: "11 Sequenced Phases"
-    details: "Learn in the exact order that matters: Python, DSA & APIs → Classical ML & LLMs → RAG, Agents & MCP → AI Security, Azure Cloud & Client Consulting."
-  - title: "Built for Real Enterprise Reality"
-    details: "Python-only and Azure-first (with AWS & GCP equivalents), covering document-level RAG permissions, evaluations, LLMOps, and BRD/SDD/SOW/ROI delivery."
-  - title: "150 DSA Problems Across 18 Patterns"
-    details: "Pattern-grouped LeetCode problems with intuition, brute-force vs. optimal Python solutions tucked inside collapsible blocks, and direct practice links."
-  - title: "3 Original Flagship Capstones"
-    details: "3 enterprise-grade FDE projects with full code, tests, evaluations, and case studies (Coming Soon)."
+  - title: "11-Phase Structured Roadmap"
+    details: "Progress in order from Python, FastAPI, and SQL through RAG, LangGraph agents, MCP integrations, security, cloud ops, and client consulting."
+  - title: "150 Pattern-Based DSA Guides"
+    details: "Master 18 core interview patterns with intuition, complexity analysis, and step-by-step Python solutions."
+  - title: "CS Core, LLD & HLD System Design"
+    details: "Operating Systems, DBMS internals, Computer Networking, SOLID & Python design patterns, and enterprise AI architectures."
+  - title: "Enterprise-First Stack"
+    details: "Focused on Python and Azure (with AWS & GCP equivalents), covering document ACLs, evaluations, observability, and real client workflows."
 ---
 
-## Why This Exists
+## How to Use This Curriculum
 
-Most learning resources leave a gap between **passing coding interviews** and **deploying trustworthy AI systems for real enterprise clients**.
+Most engineers prepare for **coding interviews** in one place and scramble to learn **production AI deployment and client scoping** on the job. This curriculum puts both on a single track:
 
-- **No login required:** Jump straight into any phase, diagram, or coding problem.
-- **Self-contained + Medium deep-dives:** Understand the core concept on-page, then read linked Medium articles whenever a topic needs deep architectural walkthroughs.
-- **Complete Curriculum Live:** All **11 FDE phases**, **150 DSA pattern guides**, and **CS Core / LLD / HLD System Design** are live today (Flagship Capstone starter repos are **Coming Soon**).
+- **Follow Phases 1–11 sequentially** if you are building from engineering fundamentals to production AI and consulting delivery.
+- **Practice DSA and CS Core in parallel:** Solve 2–3 problems a week from the **[150-Problem DSA Bank](/dsa/)** alongside **[OS, DBMS, Networking, LLD, and HLD](/system-design/)**.
+- **Verify as you go:** Every module closes with practical scenario questions and architecture trade-offs *(dedicated starter repos in **[Projects](/projects/)** are Coming Soon)*.
 
 ---
 
